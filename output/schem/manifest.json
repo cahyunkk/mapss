@@ -1,0 +1,521 @@
+{
+  "kingdom": "Aeria",
+  "minecraft_version": "1.21",
+  "data_version": 3953,
+  "format": "Sponge Schematic v2",
+  "world_status": "not_pasted",
+  "modules": [
+    {
+      "id": "capital",
+      "description": "Walled capital with four gates and districts",
+      "file": "capital.schem",
+      "size_xyz": [
+        160,
+        90,
+        160
+      ],
+      "non_air_blocks": 136058,
+      "palette_entries": 49,
+      "data_version": 3953,
+      "sha256": "37c72378ffc872e7e4b451c6594b1e9183541b59152562caecb3105be3162b53",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "castle_vaeloria",
+      "description": "Layered hill castle and throne room",
+      "file": "castle_vaeloria.schem",
+      "size_xyz": [
+        100,
+        76,
+        100
+      ],
+      "non_air_blocks": 59208,
+      "palette_entries": 15,
+      "data_version": 3953,
+      "sha256": "4739aa46445094aa4e4de94e6b55f125fad32ac2fcf3d23bb7dc6847f90d83d4",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "cathedral_aeria",
+      "description": "Gothic cathedral, bell tower, and plaza",
+      "file": "cathedral_aeria.schem",
+      "size_xyz": [
+        78,
+        84,
+        114
+      ],
+      "non_air_blocks": 61086,
+      "palette_entries": 17,
+      "data_version": 3953,
+      "sha256": "861c5c9161aed3b123920ab9984c519295ff5356db8efa412acfcbf49f2030a6",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "city_gate",
+      "description": "Twin-towered fortified gate",
+      "file": "city_gate.schem",
+      "size_xyz": [
+        60,
+        35,
+        24
+      ],
+      "non_air_blocks": 7487,
+      "palette_entries": 8,
+      "data_version": 3953,
+      "sha256": "b75ccaaa7faba11d006f277915d1b84cb5f623a12f19efff2b348b90a0177235",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "small_town",
+      "description": "Compact walled town with two gates and market districts",
+      "file": "small_town.schem",
+      "size_xyz": [
+        104,
+        64,
+        104
+      ],
+      "non_air_blocks": 44555,
+      "palette_entries": 37,
+      "data_version": 3953,
+      "sha256": "5e5c57b8b2a2eec16e140efd5169b660a82d76144889457f26d1a23e4afdb19c",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "fort",
+      "description": "Compact hill fort with a lit central keep",
+      "file": "fort.schem",
+      "size_xyz": [
+        56,
+        48,
+        56
+      ],
+      "non_air_blocks": 15884,
+      "palette_entries": 15,
+      "data_version": 3953,
+      "sha256": "31f1ba2c4b94b25bc8d4902aef4fa1c657802540cc2021c2acba9ea2514fbeb3",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "clock_tower",
+      "description": "Four-faced clock tower and bell spire",
+      "file": "clock_tower.schem",
+      "size_xyz": [
+        30,
+        84,
+        30
+      ],
+      "non_air_blocks": 6220,
+      "palette_entries": 14,
+      "data_version": 3953,
+      "sha256": "c86beee5f2497a8b018264d08682ab2bd48900d14451adcb0292c526b30a1fa9",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "windmill",
+      "description": "Large windmill with four sails",
+      "file": "windmill.schem",
+      "size_xyz": [
+        35,
+        37,
+        35
+      ],
+      "non_air_blocks": 1508,
+      "palette_entries": 12,
+      "data_version": 3953,
+      "sha256": "fcd8578ca525c8f2585f8c06d419e076e33fbb319743120eff275548798db2ae",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "windmill_large",
+      "description": "Larger windmill variant",
+      "file": "windmill_large.schem",
+      "size_xyz": [
+        45,
+        43,
+        45
+      ],
+      "non_air_blocks": 2046,
+      "palette_entries": 12,
+      "data_version": 3953,
+      "sha256": "9c3831138f77cb54c5e20fb2493173e6c620386cd2e8f2d3164444460b273e74",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "watchtower",
+      "description": "Stone watchtower with lookout",
+      "file": "watchtower.schem",
+      "size_xyz": [
+        15,
+        25,
+        15
+      ],
+      "non_air_blocks": 1237,
+      "palette_entries": 10,
+      "data_version": 3953,
+      "sha256": "dc22fdc2c6c872f12ec84793fa04ec8437b424778a5657ce0241544c62301792",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "village_farm",
+      "description": "Farm village character",
+      "file": "village_farm.schem",
+      "size_xyz": [
+        103,
+        46,
+        103
+      ],
+      "non_air_blocks": 12977,
+      "palette_entries": 28,
+      "data_version": 3953,
+      "sha256": "e9a58618deb1ab184b30d66a1ddb6207becab2af89905b5c7049463af7b95ff0",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "village_fisher",
+      "description": "Fisher village and pier character",
+      "file": "village_fisher.schem",
+      "size_xyz": [
+        103,
+        46,
+        103
+      ],
+      "non_air_blocks": 11647,
+      "palette_entries": 29,
+      "data_version": 3953,
+      "sha256": "77bdc6bcdadb79e25e43d3b09f5a51f5374020d6a7c6169f363f761326020bb9",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "village_vineyard",
+      "description": "Vineyard village character",
+      "file": "village_vineyard.schem",
+      "size_xyz": [
+        103,
+        46,
+        103
+      ],
+      "non_air_blocks": 11462,
+      "palette_entries": 30,
+      "data_version": 3953,
+      "sha256": "1ebaa0d68acabb09adb3eaa548b89af102024fdd96011e5bb435ed331d1f1631",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "village_miner",
+      "description": "Miner village and mine entrance",
+      "file": "village_miner.schem",
+      "size_xyz": [
+        103,
+        46,
+        103
+      ],
+      "non_air_blocks": 11392,
+      "palette_entries": 36,
+      "data_version": 3953,
+      "sha256": "e1af084526313db2cd4b2649e0db896bdb03df0de89ab12a72593cea0a2b893b",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "village_rancher",
+      "description": "Rancher village character",
+      "file": "village_rancher.schem",
+      "size_xyz": [
+        103,
+        46,
+        103
+      ],
+      "non_air_blocks": 12670,
+      "palette_entries": 26,
+      "data_version": 3953,
+      "sha256": "359aef601dded18991edb18c68769b0d982be2db5f0ca6405527a3ca7dc95467",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "village_forest",
+      "description": "Forest village character",
+      "file": "village_forest.schem",
+      "size_xyz": [
+        103,
+        46,
+        103
+      ],
+      "non_air_blocks": 11931,
+      "palette_entries": 33,
+      "data_version": 3953,
+      "sha256": "69b905521ca50b2b56ef7e85e66fa27318b93c6f53abf96a4bbcc14569fa9b14",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "ruins",
+      "description": "Ancient ruins and dungeon stair",
+      "file": "ruins.schem",
+      "size_xyz": [
+        50,
+        36,
+        50
+      ],
+      "non_air_blocks": 5329,
+      "palette_entries": 14,
+      "data_version": 3953,
+      "sha256": "51eed713a64445398a0d8f732b26678e2eccd29abbf935d590a5e4ee26bea619",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "crystal_tower",
+      "description": "Original amethyst crystal spire",
+      "file": "crystal_tower.schem",
+      "size_xyz": [
+        35,
+        68,
+        35
+      ],
+      "non_air_blocks": 2927,
+      "palette_entries": 8,
+      "data_version": 3953,
+      "sha256": "9a1976f37f03ec7e8571f4d30621ad1cc33e9276f3ac03e81b9573ee016d228c",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "giant_tree",
+      "description": "Original giant landmark tree",
+      "file": "giant_tree.schem",
+      "size_xyz": [
+        35,
+        52,
+        35
+      ],
+      "non_air_blocks": 2566,
+      "palette_entries": 6,
+      "data_version": 3953,
+      "sha256": "d66f81de35e8ccc1bb760d9ecde230b05d28984732b75b783343817168537b0e",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "stone_bridge",
+      "description": "Arched stone bridge",
+      "file": "stone_bridge.schem",
+      "size_xyz": [
+        17,
+        18,
+        40
+      ],
+      "non_air_blocks": 782,
+      "palette_entries": 4,
+      "data_version": 3953,
+      "sha256": "319ea18b529735e0c4338603e9410a2c96b9927e652945536667eaeeb91935e3",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "house_cottage",
+      "description": "Cottage generator variant",
+      "file": "house_cottage.schem",
+      "size_xyz": [
+        19,
+        19,
+        16
+      ],
+      "non_air_blocks": 1151,
+      "palette_entries": 14,
+      "data_version": 3953,
+      "sha256": "a9d490536c6d41ca403c35bdec948f66d3fefaa8926eed058b741efc1b7ee6f9",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "house_townhouse",
+      "description": "Townhouse generator variant",
+      "file": "house_townhouse.schem",
+      "size_xyz": [
+        20,
+        19,
+        16
+      ],
+      "non_air_blocks": 1284,
+      "palette_entries": 15,
+      "data_version": 3953,
+      "sha256": "69a6a01211dbcf1427fb53631b0a01678934171314581fce88100a0c216f45a4",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "house_longhouse",
+      "description": "Longhouse generator variant",
+      "file": "house_longhouse.schem",
+      "size_xyz": [
+        19,
+        18,
+        18
+      ],
+      "non_air_blocks": 1349,
+      "palette_entries": 15,
+      "data_version": 3953,
+      "sha256": "a93b8b39781dc87414d3dd9ce42f373c6634ab316a2694ee7c0b7fbaeca8e827",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "house_forest",
+      "description": "Forest house generator variant",
+      "file": "house_forest.schem",
+      "size_xyz": [
+        17,
+        18,
+        18
+      ],
+      "non_air_blocks": 1046,
+      "palette_entries": 14,
+      "data_version": 3953,
+      "sha256": "aba6ff3ad5ab3670d58fb69aefc8970e0b5f1276703b21097b93bea64b704d2d",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "field_wheat",
+      "description": "Fenced wheat field",
+      "file": "field_wheat.schem",
+      "size_xyz": [
+        28,
+        9,
+        22
+      ],
+      "non_air_blocks": 1114,
+      "palette_entries": 10,
+      "data_version": 3953,
+      "sha256": "4c1bd25d2e24e776bc3bad9f35cc6ea1981c684b8b1e735f014c6e8bb1fd694f",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "field_carrot",
+      "description": "Fenced carrot field",
+      "file": "field_carrot.schem",
+      "size_xyz": [
+        28,
+        9,
+        22
+      ],
+      "non_air_blocks": 1117,
+      "palette_entries": 10,
+      "data_version": 3953,
+      "sha256": "cfddbe5e4f18301c5b01c6148195692d3b63ea3cfabae321595ebf0168586dde",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "orchard",
+      "description": "Spaced orchard",
+      "file": "orchard.schem",
+      "size_xyz": [
+        41,
+        26,
+        32
+      ],
+      "non_air_blocks": 4494,
+      "palette_entries": 8,
+      "data_version": 3953,
+      "sha256": "10856f59054a0a3a95f7b00af71b6cb48c5ea5bd15dff8dec636d3f7c103f182",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "dock",
+      "description": "Wooden pier",
+      "file": "dock.schem",
+      "size_xyz": [
+        9,
+        7,
+        20
+      ],
+      "non_air_blocks": 170,
+      "palette_entries": 5,
+      "data_version": 3953,
+      "sha256": "dae798100096e526ed071379cab92a993e800b1a9be639d58458e5e1bbe9163a",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "well",
+      "description": "Stone well",
+      "file": "well.schem",
+      "size_xyz": [
+        13,
+        13,
+        13
+      ],
+      "non_air_blocks": 250,
+      "palette_entries": 7,
+      "data_version": 3953,
+      "sha256": "d9968ec37e70f64147c57dd64edf5821d3e421c67c22c58f9a8dda6d74d1f011",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "statue",
+      "description": "Winged guardian statue",
+      "file": "statue.schem",
+      "size_xyz": [
+        17,
+        25,
+        13
+      ],
+      "non_air_blocks": 756,
+      "palette_entries": 5,
+      "data_version": 3953,
+      "sha256": "cdc237054acc25013f9b10e4f191861a52fae45df55cddeb373a61a774d1820e",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "cart",
+      "description": "Wooden cargo cart",
+      "file": "cart.schem",
+      "size_xyz": [
+        11,
+        7,
+        7
+      ],
+      "non_air_blocks": 126,
+      "palette_entries": 4,
+      "data_version": 3953,
+      "sha256": "32b0772626af0514afb3bf66e54ec5dc6fb8a8a3bec07244fff791a0574aeb11",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    },
+    {
+      "id": "lantern_post",
+      "description": "Roadside lamppost",
+      "file": "lantern_post.schem",
+      "size_xyz": [
+        7,
+        8,
+        7
+      ],
+      "non_air_blocks": 18,
+      "palette_entries": 5,
+      "data_version": 3953,
+      "sha256": "736561410750fe8358d8178b5b0ab1fce72d9f3b644fb903dae8c180bba75cc5",
+      "status": "offline_module_not_pasted",
+      "foundation_note": "Local y=0 is the lowest foundation layer; adapt/paste at a validated site with a foundation offset."
+    }
+  ]
+}

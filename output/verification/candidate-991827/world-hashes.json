@@ -1,0 +1,90 @@
+{
+  "world_seed": 991827,
+  "files": [
+    {
+      "path": "level.dat",
+      "bytes": 1501,
+      "sha256": "84c96c0cb3c99a2816fcd64d4b7ddf31bc4659372f14015ae72b2c1b7ef7c1f0"
+    },
+    {
+      "path": "region/r.-1.-1.mca",
+      "bytes": 5095424,
+      "sha256": "5067669192bea8b9412a25fca132035978ddb2711d9eaee6f27c254464d36b73"
+    },
+    {
+      "path": "region/r.-1.0.mca",
+      "bytes": 7122944,
+      "sha256": "6822e6ed79fb715273d5abf068d0c2bc3124f8aaae7577adbc3d826f85c60bb1"
+    },
+    {
+      "path": "region/r.-1.1.mca",
+      "bytes": 7991296,
+      "sha256": "9a94c18e67924799dc472e76bc891d1c0654d2faf3f2257ee45b6413df00e031"
+    },
+    {
+      "path": "region/r.-1.2.mca",
+      "bytes": 5767168,
+      "sha256": "a3f614374cd59c8d20be499b0dbbbd9892559c82fdcc0f86f3c10dc896b81a52"
+    },
+    {
+      "path": "region/r.0.-1.mca",
+      "bytes": 6647808,
+      "sha256": "dadd4a9edb3baef66ecfcca25fabdf63299cd9ef44223c50a4835aac91a7417e"
+    },
+    {
+      "path": "region/r.0.0.mca",
+      "bytes": 9887744,
+      "sha256": "04d78fbb02e7e91960fee4ac3d403d48be3e0a7612ddba6847f5ce2aab77bea5"
+    },
+    {
+      "path": "region/r.0.1.mca",
+      "bytes": 10579968,
+      "sha256": "45a2b4acbd3613ef4b359c54e7e35ab39ed71fad6d27b1a6935a03e723f4fc75"
+    },
+    {
+      "path": "region/r.0.2.mca",
+      "bytes": 7225344,
+      "sha256": "1d7634b2ce4e4bc6b91d0e3865d61c077ecc9230712e263e31f92af1fdef93a8"
+    },
+    {
+      "path": "region/r.1.-1.mca",
+      "bytes": 6737920,
+      "sha256": "41dd34d7ee40c01e3b9ccc4db7cbfaa2a556c3dfd7e1215afc114f5897709a27"
+    },
+    {
+      "path": "region/r.1.0.mca",
+      "bytes": 9740288,
+      "sha256": "26cf4654c99cf19e8f1c7e71807613490e3b7ac042505498cf684d5517c1e268"
+    },
+    {
+      "path": "region/r.1.1.mca",
+      "bytes": 9736192,
+      "sha256": "f504af0a079e76a56d14f2f0ca46be307080bb24c3e821d98ed6f8a52ac79aa2"
+    },
+    {
+      "path": "region/r.1.2.mca",
+      "bytes": 6819840,
+      "sha256": "9443dfc603885e05888eb504d0f60c21c0016f936daa78a0ea4c2ea3f61f48c4"
+    },
+    {
+      "path": "region/r.2.-1.mca",
+      "bytes": 5021696,
+      "sha256": "955c86b929b97d8dda6683b18ee757698aebe4eabe8c15f603029ff1205d4493"
+    },
+    {
+      "path": "region/r.2.0.mca",
+      "bytes": 6451200,
+      "sha256": "62f17a3c84f9553484272c6bce7f544d0fd672898dd181dbaa4935ac238c17fe"
+    },
+    {
+      "path": "region/r.2.1.mca",
+      "bytes": 6725632,
+      "sha256": "3fdd30c1b80ea6a383a7ab75ed410e023189570a0824b9e721cc002702da3feb"
+    },
+    {
+      "path": "region/r.2.2.mca",
+      "bytes": 5779456,
+      "sha256": "50c6a92c40282a4c5742451f592cd854b4320d93f571d2030eacbc748889271e"
+    }
+  ]
+}

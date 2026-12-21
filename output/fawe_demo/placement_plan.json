@@ -1,0 +1,946 @@
+{
+  "kingdom": "Aeria",
+  "status": "demo_only_not_a_world_selection",
+  "placements": [
+    {
+      "site_id": "capital-01",
+      "module": "capital",
+      "paste_xyz": [
+        48,
+        72,
+        144
+      ],
+      "rotation_degrees": 180,
+      "rotation_pivot_xyz": [
+        128,
+        74,
+        224
+      ],
+      "footprint": {
+        "width": 160,
+        "depth": 160,
+        "rotated_width": 160,
+        "rotated_depth": 160,
+        "bounds_xz": [
+          48,
+          144,
+          208,
+          304
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "castle-01",
+      "module": "castle_vaeloria",
+      "paste_xyz": [
+        310,
+        111,
+        110
+      ],
+      "rotation_degrees": 270,
+      "rotation_pivot_xyz": [
+        360,
+        113,
+        160
+      ],
+      "footprint": {
+        "width": 100,
+        "depth": 100,
+        "rotated_width": 100,
+        "rotated_depth": 100,
+        "bounds_xz": [
+          310,
+          110,
+          410,
+          210
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "cathedral-01",
+      "module": "cathedral_aeria",
+      "paste_xyz": [
+        185,
+        71,
+        319
+      ],
+      "rotation_degrees": 0,
+      "rotation_pivot_xyz": [
+        224,
+        73,
+        376
+      ],
+      "footprint": {
+        "width": 78,
+        "depth": 114,
+        "rotated_width": 78,
+        "rotated_depth": 114,
+        "bounds_xz": [
+          185,
+          319,
+          263,
+          433
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "fort-01",
+      "module": "fort",
+      "paste_xyz": [
+        420,
+        69,
+        396
+      ],
+      "rotation_degrees": 180,
+      "rotation_pivot_xyz": [
+        448,
+        71,
+        424
+      ],
+      "footprint": {
+        "width": 56,
+        "depth": 56,
+        "rotated_width": 56,
+        "rotated_depth": 56,
+        "bounds_xz": [
+          420,
+          396,
+          476,
+          452
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "fort-02",
+      "module": "fort",
+      "paste_xyz": [
+        412,
+        76,
+        36
+      ],
+      "rotation_degrees": 90,
+      "rotation_pivot_xyz": [
+        440,
+        78,
+        64
+      ],
+      "footprint": {
+        "width": 56,
+        "depth": 56,
+        "rotated_width": 56,
+        "rotated_depth": 56,
+        "bounds_xz": [
+          412,
+          36,
+          468,
+          92
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "landmark-01",
+      "module": "crystal_tower",
+      "paste_xyz": [
+        423,
+        76,
+        119
+      ],
+      "rotation_degrees": 0,
+      "rotation_pivot_xyz": [
+        440,
+        78,
+        136
+      ],
+      "footprint": {
+        "width": 35,
+        "depth": 35,
+        "rotated_width": 35,
+        "rotated_depth": 35,
+        "bounds_xz": [
+          423,
+          119,
+          458,
+          154
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "landmark-02",
+      "module": "giant_tree",
+      "paste_xyz": [
+        31,
+        74,
+        23
+      ],
+      "rotation_degrees": 90,
+      "rotation_pivot_xyz": [
+        48,
+        76,
+        40
+      ],
+      "footprint": {
+        "width": 35,
+        "depth": 35,
+        "rotated_width": 35,
+        "rotated_depth": 35,
+        "bounds_xz": [
+          31,
+          23,
+          66,
+          58
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "landmark-03",
+      "module": "statue",
+      "paste_xyz": [
+        424,
+        69,
+        250
+      ],
+      "rotation_degrees": 180,
+      "rotation_pivot_xyz": [
+        432,
+        71,
+        256
+      ],
+      "footprint": {
+        "width": 17,
+        "depth": 13,
+        "rotated_width": 17,
+        "rotated_depth": 13,
+        "bounds_xz": [
+          424,
+          250,
+          441,
+          263
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "ruins-01",
+      "module": "ruins",
+      "paste_xyz": [
+        343,
+        70,
+        47
+      ],
+      "rotation_degrees": 270,
+      "rotation_pivot_xyz": [
+        368,
+        72,
+        72
+      ],
+      "footprint": {
+        "width": 50,
+        "depth": 50,
+        "rotated_width": 50,
+        "rotated_depth": 50,
+        "bounds_xz": [
+          343,
+          47,
+          393,
+          97
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "ruins-02",
+      "module": "ruins",
+      "paste_xyz": [
+        423,
+        71,
+        175
+      ],
+      "rotation_degrees": 0,
+      "rotation_pivot_xyz": [
+        448,
+        73,
+        200
+      ],
+      "footprint": {
+        "width": 50,
+        "depth": 50,
+        "rotated_width": 50,
+        "rotated_depth": 50,
+        "bounds_xz": [
+          423,
+          175,
+          473,
+          225
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "small_town-01",
+      "module": "small_town",
+      "paste_xyz": [
+        276,
+        68,
+        228
+      ],
+      "rotation_degrees": 270,
+      "rotation_pivot_xyz": [
+        328,
+        70,
+        280
+      ],
+      "footprint": {
+        "width": 104,
+        "depth": 104,
+        "rotated_width": 104,
+        "rotated_depth": 104,
+        "bounds_xz": [
+          276,
+          228,
+          380,
+          332
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "village-01",
+      "module": "village_farm",
+      "paste_xyz": [
+        93,
+        75,
+        29
+      ],
+      "rotation_degrees": 180,
+      "rotation_pivot_xyz": [
+        144,
+        77,
+        80
+      ],
+      "footprint": {
+        "width": 103,
+        "depth": 103,
+        "rotated_width": 103,
+        "rotated_depth": 103,
+        "bounds_xz": [
+          93,
+          29,
+          196,
+          132
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "village-02",
+      "module": "village_fisher",
+      "paste_xyz": [
+        277,
+        67,
+        349
+      ],
+      "rotation_degrees": 90,
+      "rotation_pivot_xyz": [
+        328,
+        69,
+        400
+      ],
+      "footprint": {
+        "width": 103,
+        "depth": 103,
+        "rotated_width": 103,
+        "rotated_depth": 103,
+        "bounds_xz": [
+          277,
+          349,
+          380,
+          452
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "village-03",
+      "module": "village_vineyard",
+      "paste_xyz": [
+        69,
+        83,
+        317
+      ],
+      "rotation_degrees": 270,
+      "rotation_pivot_xyz": [
+        120,
+        85,
+        368
+      ],
+      "footprint": {
+        "width": 103,
+        "depth": 103,
+        "rotated_width": 103,
+        "rotated_depth": 103,
+        "bounds_xz": [
+          69,
+          317,
+          172,
+          420
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "village-04",
+      "module": "village_miner",
+      "paste_xyz": [
+        397,
+        67,
+        277
+      ],
+      "rotation_degrees": 180,
+      "rotation_pivot_xyz": [
+        448,
+        69,
+        328
+      ],
+      "footprint": {
+        "width": 103,
+        "depth": 103,
+        "rotated_width": 103,
+        "rotated_depth": 103,
+        "bounds_xz": [
+          397,
+          277,
+          500,
+          380
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "village-05",
+      "module": "village_rancher",
+      "paste_xyz": [
+        213,
+        68,
+        -11
+      ],
+      "rotation_degrees": 270,
+      "rotation_pivot_xyz": [
+        264,
+        70,
+        40
+      ],
+      "footprint": {
+        "width": 103,
+        "depth": 103,
+        "rotated_width": 103,
+        "rotated_depth": 103,
+        "bounds_xz": [
+          213,
+          -11,
+          316,
+          92
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "watchtower-01",
+      "module": "watchtower",
+      "paste_xyz": [
+        225,
+        76,
+        241
+      ],
+      "rotation_degrees": 0,
+      "rotation_pivot_xyz": [
+        232,
+        78,
+        248
+      ],
+      "footprint": {
+        "width": 15,
+        "depth": 15,
+        "rotated_width": 15,
+        "rotated_depth": 15,
+        "bounds_xz": [
+          225,
+          241,
+          240,
+          256
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "watchtower-02",
+      "module": "watchtower",
+      "paste_xyz": [
+        89,
+        117,
+        433
+      ],
+      "rotation_degrees": 270,
+      "rotation_pivot_xyz": [
+        96,
+        119,
+        440
+      ],
+      "footprint": {
+        "width": 15,
+        "depth": 15,
+        "rotated_width": 15,
+        "rotated_depth": 15,
+        "bounds_xz": [
+          89,
+          433,
+          104,
+          448
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "watchtower-03",
+      "module": "watchtower",
+      "paste_xyz": [
+        393,
+        69,
+        393
+      ],
+      "rotation_degrees": 0,
+      "rotation_pivot_xyz": [
+        400,
+        71,
+        400
+      ],
+      "footprint": {
+        "width": 15,
+        "depth": 15,
+        "rotated_width": 15,
+        "rotated_depth": 15,
+        "bounds_xz": [
+          393,
+          393,
+          408,
+          408
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "watchtower-04",
+      "module": "watchtower",
+      "paste_xyz": [
+        57,
+        104,
+        433
+      ],
+      "rotation_degrees": 270,
+      "rotation_pivot_xyz": [
+        64,
+        106,
+        440
+      ],
+      "footprint": {
+        "width": 15,
+        "depth": 15,
+        "rotated_width": 15,
+        "rotated_depth": 15,
+        "bounds_xz": [
+          57,
+          433,
+          72,
+          448
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "watchtower-05",
+      "module": "watchtower",
+      "paste_xyz": [
+        281,
+        69,
+        193
+      ],
+      "rotation_degrees": 90,
+      "rotation_pivot_xyz": [
+        288,
+        71,
+        200
+      ],
+      "footprint": {
+        "width": 15,
+        "depth": 15,
+        "rotated_width": 15,
+        "rotated_depth": 15,
+        "bounds_xz": [
+          281,
+          193,
+          296,
+          208
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "watchtower-06",
+      "module": "watchtower",
+      "paste_xyz": [
+        121,
+        96,
+        433
+      ],
+      "rotation_degrees": 0,
+      "rotation_pivot_xyz": [
+        128,
+        98,
+        440
+      ],
+      "footprint": {
+        "width": 15,
+        "depth": 15,
+        "rotated_width": 15,
+        "rotated_depth": 15,
+        "bounds_xz": [
+          121,
+          433,
+          136,
+          448
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "watchtower-07",
+      "module": "watchtower",
+      "paste_xyz": [
+        65,
+        77,
+        81
+      ],
+      "rotation_degrees": 90,
+      "rotation_pivot_xyz": [
+        72,
+        79,
+        88
+      ],
+      "footprint": {
+        "width": 15,
+        "depth": 15,
+        "rotated_width": 15,
+        "rotated_depth": 15,
+        "bounds_xz": [
+          65,
+          81,
+          80,
+          96
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "windmill-01",
+      "module": "windmill",
+      "paste_xyz": [
+        223,
+        78,
+        271
+      ],
+      "rotation_degrees": 90,
+      "rotation_pivot_xyz": [
+        240,
+        80,
+        288
+      ],
+      "footprint": {
+        "width": 35,
+        "depth": 35,
+        "rotated_width": 35,
+        "rotated_depth": 35,
+        "bounds_xz": [
+          223,
+          271,
+          258,
+          306
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "windmill-02",
+      "module": "windmill_large",
+      "paste_xyz": [
+        226,
+        67,
+        106
+      ],
+      "rotation_degrees": 270,
+      "rotation_pivot_xyz": [
+        248,
+        69,
+        128
+      ],
+      "footprint": {
+        "width": 45,
+        "depth": 45,
+        "rotated_width": 45,
+        "rotated_depth": 45,
+        "bounds_xz": [
+          226,
+          106,
+          271,
+          151
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    },
+    {
+      "site_id": "windmill-03",
+      "module": "windmill",
+      "paste_xyz": [
+        223,
+        70,
+        167
+      ],
+      "rotation_degrees": 270,
+      "rotation_pivot_xyz": [
+        240,
+        72,
+        184
+      ],
+      "footprint": {
+        "width": 35,
+        "depth": 35,
+        "rotated_width": 35,
+        "rotated_depth": 35,
+        "bounds_xz": [
+          223,
+          167,
+          258,
+          202
+        ]
+      },
+      "foundation_offset_y": -2,
+      "status": "template_not_executed",
+      "requires": [
+        "terrain adaptation",
+        "collision check",
+        "rotation handling",
+        "verify FAWE clipboard pivot and rotated bounds",
+        "FAWE test on a copy"
+      ]
+    }
+  ],
+  "warnings": [],
+  "world_border": "not_created_by_this_tool",
+  "anchor_convention": "paste_xyz is the lower X/Z origin after rotation; site x/z is a reference block, not an assumed clipboard center",
+  "note": "This is a placement template, not a completed world or an executed FAWE script. Verify rotation pivot and bounds with a no-paste preview on a copy."
+}

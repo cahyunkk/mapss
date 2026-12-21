@@ -1,0 +1,1 @@
+"""Parameterised vanilla-block generators."""

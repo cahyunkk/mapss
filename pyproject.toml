@@ -1,0 +1,13 @@
+[project]
+name = "aeria-mapss"
+version = "0.1.0"
+description = "Original offline Minecraft Java 1.21 kingdom modules and world-analysis tools"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26",
+  "nbtlib>=2.0.4",
+  "Pillow>=10.0",
+]
+
+[tool.unittest]
+start-directory = "tests"

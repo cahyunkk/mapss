@@ -1,0 +1,16 @@
+{
+  "target": {
+    "minecraft_version": "1.21",
+    "data_version": 3953
+  },
+  "source_package": "minecraft-data@3.120.0",
+  "source_tarball": "https://registry.npmjs.org/minecraft-data/-/minecraft-data-3.120.0.tgz",
+  "source_tarball_sha256": "d10b24e3b66e71470f52f4c427c9936a6007dc1467007ba1ace0142832e0c85c",
+  "npm_entry": "1.21",
+  "npm_blocks_mapping": "./minecraft-data/data/pc/1.21.1/blocks.json",
+  "source_blocks_sha256": "7d1d95c4e0255f9f269293e8077c7923c9ec0ff902a9a475ed131da8b26bc654",
+  "source_block_entries": 1060,
+  "compact_entries": 1060,
+  "compact_mapping_exact_match": true,
+  "note": "The npm data.js entry for 1.21 explicitly maps blocks to the 1.21.1 blocks.json file. This is the package's 1.21 mapping, not a silent version substitution. The project target remains DataVersion 3953; npm protocol version 767 is not Minecraft DataVersion."
+}

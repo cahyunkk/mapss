@@ -1,0 +1,202 @@
+{
+  "schematics": {
+    "passed": true,
+    "warnings_only_passed": false,
+    "files_checked": 32,
+    "results": [
+      {
+        "file": "output/schem/capital.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/cart.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/castle_vaeloria.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/cathedral_aeria.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/city_gate.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/clock_tower.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/crystal_tower.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/dock.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/field_carrot.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/field_wheat.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/fort.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/giant_tree.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/house_cottage.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/house_forest.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/house_longhouse.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/house_townhouse.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/lantern_post.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/orchard.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/ruins.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/small_town.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/statue.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/stone_bridge.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/village_farm.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/village_fisher.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/village_forest.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/village_miner.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/village_rancher.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/village_vineyard.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/watchtower.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/well.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/windmill.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "output/schem/windmill_large.schem",
+        "passed": true,
+        "errors": [],
+        "warnings": []
+      }
+    ]
+  },
+  "passed": true
+}

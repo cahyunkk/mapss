@@ -1,0 +1,795 @@
+{
+  "roads": [
+    {
+      "id": "road-001",
+      "kind": "trail",
+      "points": [
+        [
+          112,
+          112
+        ],
+        [
+          108,
+          116
+        ],
+        [
+          104,
+          120
+        ],
+        [
+          100,
+          124
+        ],
+        [
+          96,
+          128
+        ],
+        [
+          92,
+          132
+        ],
+        [
+          88,
+          136
+        ],
+        [
+          84,
+          140
+        ],
+        [
+          84,
+          144
+        ],
+        [
+          84,
+          148
+        ],
+        [
+          80,
+          152
+        ],
+        [
+          76,
+          156
+        ],
+        [
+          72,
+          160
+        ],
+        [
+          68,
+          164
+        ],
+        [
+          64,
+          168
+        ],
+        [
+          60,
+          172
+        ],
+        [
+          60,
+          176
+        ],
+        [
+          56,
+          176
+        ],
+        [
+          52,
+          176
+        ],
+        [
+          56,
+          180
+        ],
+        [
+          52,
+          180
+        ],
+        [
+          56,
+          184
+        ],
+        [
+          52,
+          184
+        ],
+        [
+          56,
+          188
+        ],
+        [
+          52,
+          188
+        ],
+        [
+          56,
+          192
+        ],
+        [
+          52,
+          192
+        ],
+        [
+          48,
+          192
+        ],
+        [
+          52,
+          196
+        ],
+        [
+          48,
+          196
+        ],
+        [
+          52,
+          200
+        ],
+        [
+          48,
+          200
+        ],
+        [
+          52,
+          204
+        ],
+        [
+          52,
+          208
+        ],
+        [
+          48,
+          212
+        ]
+      ],
+      "width": 2,
+      "surface": "minecraft:dirt_path",
+      "bridges": [],
+      "metadata": {
+        "from": "capital-01",
+        "to": "watchtower-01",
+        "point_surfaces": [
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path"
+        ]
+      }
+    },
+    {
+      "id": "road-002",
+      "kind": "trail",
+      "points": [
+        [
+          112,
+          112
+        ],
+        [
+          116,
+          108
+        ],
+        [
+          120,
+          104
+        ],
+        [
+          124,
+          104
+        ],
+        [
+          128,
+          100
+        ],
+        [
+          132,
+          100
+        ],
+        [
+          136,
+          100
+        ],
+        [
+          140,
+          100
+        ],
+        [
+          144,
+          100
+        ],
+        [
+          148,
+          100
+        ],
+        [
+          152,
+          104
+        ],
+        [
+          156,
+          108
+        ],
+        [
+          160,
+          112
+        ],
+        [
+          164,
+          116
+        ],
+        [
+          168,
+          116
+        ],
+        [
+          172,
+          116
+        ],
+        [
+          176,
+          116
+        ],
+        [
+          180,
+          116
+        ],
+        [
+          184,
+          116
+        ],
+        [
+          188,
+          116
+        ],
+        [
+          192,
+          116
+        ],
+        [
+          196,
+          120
+        ],
+        [
+          200,
+          124
+        ],
+        [
+          204,
+          128
+        ],
+        [
+          208,
+          132
+        ],
+        [
+          212,
+          136
+        ]
+      ],
+      "width": 2,
+      "surface": "minecraft:dirt_path",
+      "bridges": [],
+      "metadata": {
+        "from": "capital-01",
+        "to": "watchtower-02",
+        "point_surfaces": [
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path"
+        ]
+      }
+    },
+    {
+      "id": "road-003",
+      "kind": "trail",
+      "points": [
+        [
+          212,
+          136
+        ],
+        [
+          212,
+          132
+        ],
+        [
+          212,
+          128
+        ],
+        [
+          212,
+          124
+        ],
+        [
+          212,
+          120
+        ],
+        [
+          212,
+          116
+        ],
+        [
+          212,
+          112
+        ],
+        [
+          212,
+          108
+        ],
+        [
+          212,
+          104
+        ],
+        [
+          212,
+          100
+        ],
+        [
+          212,
+          96
+        ],
+        [
+          212,
+          92
+        ]
+      ],
+      "width": 2,
+      "surface": "minecraft:dirt_path",
+      "bridges": [],
+      "metadata": {
+        "from": "watchtower-02",
+        "to": "watchtower-03",
+        "point_surfaces": [
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path"
+        ]
+      }
+    },
+    {
+      "id": "road-004",
+      "kind": "trail",
+      "points": [
+        [
+          212,
+          136
+        ],
+        [
+          208,
+          140
+        ],
+        [
+          208,
+          144
+        ],
+        [
+          208,
+          148
+        ],
+        [
+          204,
+          152
+        ],
+        [
+          204,
+          156
+        ],
+        [
+          204,
+          160
+        ],
+        [
+          204,
+          164
+        ],
+        [
+          204,
+          168
+        ],
+        [
+          204,
+          172
+        ],
+        [
+          204,
+          176
+        ],
+        [
+          204,
+          180
+        ],
+        [
+          204,
+          184
+        ],
+        [
+          200,
+          188
+        ],
+        [
+          196,
+          192
+        ],
+        [
+          192,
+          196
+        ],
+        [
+          188,
+          200
+        ],
+        [
+          184,
+          204
+        ],
+        [
+          184,
+          208
+        ],
+        [
+          184,
+          212
+        ]
+      ],
+      "width": 2,
+      "surface": "minecraft:dirt_path",
+      "bridges": [],
+      "metadata": {
+        "from": "watchtower-02",
+        "to": "watchtower-04",
+        "point_surfaces": [
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path"
+        ]
+      }
+    },
+    {
+      "id": "road-005",
+      "kind": "trail",
+      "points": [
+        [
+          212,
+          136
+        ],
+        [
+          212,
+          140
+        ],
+        [
+          212,
+          144
+        ],
+        [
+          212,
+          148
+        ],
+        [
+          212,
+          152
+        ],
+        [
+          212,
+          156
+        ],
+        [
+          212,
+          160
+        ],
+        [
+          212,
+          164
+        ]
+      ],
+      "width": 2,
+      "surface": "minecraft:dirt_path",
+      "bridges": [],
+      "metadata": {
+        "from": "watchtower-02",
+        "to": "watchtower-05",
+        "point_surfaces": [
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path",
+          "minecraft:dirt_path"
+        ]
+      }
+    },
+    {
+      "id": "trail-out-01",
+      "kind": "trail",
+      "points": [
+        [
+          48,
+          212
+        ],
+        [
+          44,
+          216
+        ],
+        [
+          40,
+          216
+        ],
+        [
+          36,
+          212
+        ],
+        [
+          36,
+          216
+        ],
+        [
+          36,
+          220
+        ],
+        [
+          32,
+          216
+        ],
+        [
+          32,
+          220
+        ],
+        [
+          28,
+          216
+        ],
+        [
+          28,
+          220
+        ],
+        [
+          28,
+          224
+        ],
+        [
+          24,
+          220
+        ],
+        [
+          24,
+          224
+        ],
+        [
+          20,
+          220
+        ],
+        [
+          20,
+          224
+        ],
+        [
+          20,
+          228
+        ],
+        [
+          16,
+          224
+        ],
+        [
+          12,
+          220
+        ],
+        [
+          8,
+          216
+        ],
+        [
+          4,
+          212
+        ],
+        [
+          0,
+          212
+        ]
+      ],
+      "width": 2,
+      "surface": "minecraft:dirt_path",
+      "bridges": [],
+      "metadata": {
+        "from": "watchtower-01",
+        "invitation": true
+      }
+    },
+    {
+      "id": "trail-out-02",
+      "kind": "trail",
+      "points": [
+        [
+          212,
+          136
+        ],
+        [
+          216,
+          136
+        ],
+        [
+          220,
+          136
+        ],
+        [
+          224,
+          136
+        ],
+        [
+          228,
+          136
+        ],
+        [
+          232,
+          136
+        ],
+        [
+          236,
+          136
+        ],
+        [
+          240,
+          136
+        ],
+        [
+          244,
+          136
+        ],
+        [
+          248,
+          136
+        ],
+        [
+          252,
+          136
+        ]
+      ],
+      "width": 2,
+      "surface": "minecraft:dirt_path",
+      "bridges": [],
+      "metadata": {
+        "from": "watchtower-02",
+        "invitation": true
+      }
+    },
+    {
+      "id": "trail-out-03",
+      "kind": "trail",
+      "points": [
+        [
+          212,
+          92
+        ],
+        [
+          216,
+          92
+        ],
+        [
+          220,
+          92
+        ],
+        [
+          224,
+          92
+        ],
+        [
+          228,
+          92
+        ],
+        [
+          232,
+          92
+        ],
+        [
+          236,
+          92
+        ],
+        [
+          240,
+          92
+        ],
+        [
+          244,
+          92
+        ],
+        [
+          248,
+          92
+        ],
+        [
+          252,
+          92
+        ]
+      ],
+      "width": 2,
+      "surface": "minecraft:dirt_path",
+      "bridges": [],
+      "metadata": {
+        "from": "watchtower-03",
+        "invitation": true
+      }
+    }
+  ]
+}

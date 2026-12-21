@@ -1,0 +1,43 @@
+{
+  "world": {
+    "world": ".tools/recovery-991827-server/world",
+    "passed": true,
+    "errors": [],
+    "warnings": [
+      "4884 partial chunks skipped for terrain analysis"
+    ],
+    "regions_read": 16,
+    "chunks_read": 14884,
+    "detailed_block_decoding": false,
+    "full_chunks": 10000,
+    "partial_chunks": 4884,
+    "chunk_statuses": {
+      "minecraft:biomes": 420,
+      "minecraft:carvers": 412,
+      "minecraft:full": 10000,
+      "minecraft:initialize_light": 404,
+      "minecraft:structure_starts": 3648
+    },
+    "invalid_blocks": {},
+    "world_border": "default",
+    "world_border_custom": false,
+    "world_border_details": {
+      "status": "default",
+      "custom": false,
+      "tags": [],
+      "non_default": [],
+      "present": [
+        "BorderCenterX",
+        "BorderCenterZ",
+        "BorderDamagePerBlock",
+        "BorderSafeZone",
+        "BorderSize",
+        "BorderSizeLerpTarget",
+        "BorderSizeLerpTime",
+        "BorderWarningBlocks",
+        "BorderWarningTime"
+      ]
+    }
+  },
+  "passed": true
+}

@@ -1,0 +1,21 @@
+{
+  "status": "pending_world_analysis",
+  "kingdom": "Aeria",
+  "config": {
+    "seed": 184729,
+    "kingdom_size": 1024,
+    "margin": 256,
+    "origin_x": 0,
+    "origin_z": 0,
+    "minecraft_version": "1.21",
+    "data_version": 3953
+  },
+  "coordinate_convention": "Minecraft Java: +X east, +Z south, +Y up",
+  "sites": [],
+  "warnings": [
+    "Final 1024×1024 + margin analysis is still pending; the disposable 256×256 vanilla analysis is not a final coordinate selection."
+  ],
+  "metrics": {
+    "site_count": 0.0
+  }
+}

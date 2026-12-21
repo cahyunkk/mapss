@@ -1,0 +1,51 @@
+{
+  "status": "candidate_terrain_adaptation_required",
+  "decision": "retain_47_sites_for_terrain_adaptation",
+  "decision_source": "user_review",
+  "seed": 991827,
+  "origin_xz": [0, 0],
+  "minecraft_version": "1.21",
+  "data_version": 3953,
+  "kingdom_size": 1024,
+  "margin": 256,
+  "site_count": 47,
+  "road_request_count": 49,
+  "coverage": {
+    "regions_read": 16,
+    "chunk_entries_read": 9216,
+    "full_chunks": 9216,
+    "partial_chunks_skipped": 0,
+    "unseen_fraction": 0.0,
+    "chunk_bounds": [-16, -16, 79, 79]
+  },
+  "terrain": {
+    "step4_water_fraction": 0.1227145724826389,
+    "fullres_water_fraction": 0.12291124131944445,
+    "step4_checks_passed": true,
+    "step4_error_count": 0,
+    "step4_sampled_water_site_count": 13,
+    "fullres_checks_passed": false,
+    "fullres_slope_error_count": 22,
+    "fullres_sampled_water_site_count": 16,
+    "fullres_scope": "full_resolution_footprints"
+  },
+  "paste_allowed": false,
+  "verification_complete": false,
+  "root_sites_json_status": "pending_world_analysis",
+  "required_before_paste": [
+    "terrain adaptation for slope and shoreline findings",
+    "foundation and floating-block verification",
+    "vanilla structure collision review",
+    "protected-border identity and outside-chunk continuity checks",
+    "FAWE compatibility, clipboard pivot/no-paste verification, and in-game review"
+  ],
+  "reports": {
+    "sites": "sites.json",
+    "roads": "roads.json",
+    "step4_collision": "collision-step4.json",
+    "fullres_collision": "collision-fullres.json",
+    "step4_terrain": "terrain-step4.npz",
+    "fullres_terrain": "terrain-fullres.npz",
+    "world_hashes": "world-hashes.json"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "target": {
+    "minecraft_version": "1.21",
+    "data_version": 3953
+  },
+  "java": {
+    "version": "21.0.13.1",
+    "source": "jdk4py==21.0.13.1 (ignored .venv)"
+  },
+  "vanilla_server": {
+    "version": "1.21",
+    "size_bytes": 51623779,
+    "sha1": "450698d1863ab5180c25d7c804ef0fe6369dd1ba",
+    "sha256": "c96394da86f9d9f9ef7ca2d2ee1f2f0980c29b7aa5c94b43c02c50435dbcf53f",
+    "verification": "SHA-1 and size match Mojang 1.21 version metadata"
+  },
+  "paper_server": {
+    "version": "1.21-130",
+    "size_bytes": 49049109,
+    "sha1": "7d043924ad32fbbf92d6c138efea7c764839cb4e",
+    "sha256": "ab9bb1afc3cea6978a0c03ce8448aa654fe8a9c4dddf341e7cbda1b0edaa73f5",
+    "verification": "SHA-256 matches the published Paper Fill object identifier; binary obtained from a GitHub mirror",
+    "smoke_test": "started / passed with prepared Paperclip runtime cache"
+  },
+  "disposable_world": {
+    "path": "base_world/vanilla",
+    "seed_for_analysis_only": 184729,
+    "level_data_version": 3953,
+    "regions_read": 4,
+    "chunk_entries": 1764,
+    "full_chunks": 400,
+    "partial_chunks": 1364,
+    "world_border": "default (no custom border detected)",
+    "analysis_area": {
+      "origin_x": -128,
+      "origin_z": -128,
+      "size": 256,
+      "margin": 0,
+      "full_chunks_read": 256,
+      "unseen_fraction": 0.0,
+      "selected_sites": 3,
+      "road_requests": 2,
+      "status": "disposable_real_world_analysis_not_final",
+      "footprint_collision": {
+        "method": "exact_rotated_rectangles",
+        "overlaps": 0,
+        "terrain_check_scope": "site_centers_only",
+        "full_footprint_terrain_verification": "pending"
+      }
+    },
+    "sha256_manifest": "output/verification/base-world-sha256.txt",
+    "sha256_verification": {
+      "status": "passed",
+      "checked_files": 15
+    }
+  },
+  "not_complete": [
+    "final 1024x1024 kingdom plus 256-block margin analysis",
+    "final seed, origin, spawn, and site coordinates",
+    "FAWE installation, schematic loading, and paste",
+    "vanilla-structure collision and protected-border identity for the final kingdom",
+    "in-game lighting, mob spawning, texture, and rotation review"
+  ],
+  "unit_tests": {
+    "status": "passed",
+    "test_count": 33,
+    "log": "output/verification/tests.log"
+  },
+  "schematic_validation": {
+    "status": "passed",
+    "files_checked": 32,
+    "report": "output/verification/schematic_validation.json"
+  },
+  "footprint_audit": {
+    "cathedral": {
+      "size_xyz": [
+        78,
+        84,
+        114
+      ],
+      "circumscribed_radius_blocks": 70,
+      "rotations_checked": [
+        0,
+        90,
+        180,
+        270
+      ]
+    },
+    "collision": "exact rotated rectangles; conservative radius fallback for legacy records",
+    "placement": "lower X/Z origin after rotation plus explicit clipboard pivot and bounds",
+    "demo_512": {
+      "sites": 26,
+      "roads": 28,
+      "overlaps": 0
+    },
+    "demo_256": {
+      "sites": 5,
+      "roads": 4,
+      "overlaps": 0
+    },
+    "full_footprint_terrain_verification": "pending full-resolution world data"
+  },
+  "block_registry": {
+    "status": "passed",
+    "source_package": "minecraft-data@3.120.0",
+    "npm_entry": "1.21",
+    "npm_blocks_mapping": "./minecraft-data/data/pc/1.21.1/blocks.json",
+    "entries": 1060,
+    "exact_compact_match": true,
+    "provenance": "data/registry_provenance.json"
+  }
+}

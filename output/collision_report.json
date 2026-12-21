@@ -1,0 +1,520 @@
+{
+  "sites": {
+    "status": "demo_only_not_a_world_selection",
+    "passed": false,
+    "checks_passed": true,
+    "verification_complete": false,
+    "pending": [
+      "footprint-wide water/slope/foundation verification requires full-resolution world data; current terrain checks sample site centers",
+      "vanilla structure collision check pending: supply base-world structure data"
+    ],
+    "errors": [],
+    "warnings": [
+      "footprint-wide water/slope/foundation verification requires full-resolution world data; current terrain checks sample site centers",
+      "vanilla structure collision check pending: supply base-world structure data"
+    ],
+    "overlaps": [],
+    "site_count": 26,
+    "footprint_method": "exact_rotated_rectangles",
+    "footprint_fallback_sites": [],
+    "terrain_check_scope": "site_centers_only"
+  },
+  "modules": {
+    "passed": true,
+    "files_checked": 32,
+    "results": [
+      {
+        "file": "output/schem/capital.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "8 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "46 enclosed air components have no adjacent light block; verify in game",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "8 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "46 enclosed air components have no adjacent light block; verify in game"
+        ],
+        "unsupported_columns": 8,
+        "enclosed_air_components_without_light": 46,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/cart.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "36 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "36 columns have elevated blocks but no local foundation; inspect intentional overhangs"
+        ],
+        "unsupported_columns": 36,
+        "enclosed_air_components_without_light": 0,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/castle_vaeloria.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "60 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "25 enclosed air components have no adjacent light block; verify in game",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "60 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "25 enclosed air components have no adjacent light block; verify in game"
+        ],
+        "unsupported_columns": 60,
+        "enclosed_air_components_without_light": 25,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/cathedral_aeria.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "23 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "23 columns have elevated blocks but no local foundation; inspect intentional overhangs"
+        ],
+        "unsupported_columns": 23,
+        "enclosed_air_components_without_light": 0,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/city_gate.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "10 enclosed air components have no adjacent light block; verify in game",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "10 enclosed air components have no adjacent light block; verify in game"
+        ],
+        "unsupported_columns": 0,
+        "enclosed_air_components_without_light": 10,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/clock_tower.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "1 enclosed air components have no adjacent light block; verify in game",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "1 enclosed air components have no adjacent light block; verify in game"
+        ],
+        "unsupported_columns": 0,
+        "enclosed_air_components_without_light": 1,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/crystal_tower.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "4 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "1 enclosed air components have no adjacent light block; verify in game",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "4 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "1 enclosed air components have no adjacent light block; verify in game"
+        ],
+        "unsupported_columns": 4,
+        "enclosed_air_components_without_light": 1,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/dock.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "14 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "14 columns have elevated blocks but no local foundation; inspect intentional overhangs"
+        ],
+        "unsupported_columns": 14,
+        "enclosed_air_components_without_light": 0,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/field_carrot.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [],
+        "unsupported_columns": 0,
+        "enclosed_air_components_without_light": 0,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/field_wheat.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [],
+        "unsupported_columns": 0,
+        "enclosed_air_components_without_light": 0,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/fort.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "4 enclosed air components have no adjacent light block; verify in game",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "4 enclosed air components have no adjacent light block; verify in game"
+        ],
+        "unsupported_columns": 0,
+        "enclosed_air_components_without_light": 4,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/giant_tree.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "361 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "21 enclosed air components have no adjacent light block; verify in game",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "361 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "21 enclosed air components have no adjacent light block; verify in game"
+        ],
+        "unsupported_columns": 361,
+        "enclosed_air_components_without_light": 21,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/house_cottage.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "45 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "45 columns have elevated blocks but no local foundation; inspect intentional overhangs"
+        ],
+        "unsupported_columns": 45,
+        "enclosed_air_components_without_light": 0,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/house_forest.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "45 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "45 columns have elevated blocks but no local foundation; inspect intentional overhangs"
+        ],
+        "unsupported_columns": 45,
+        "enclosed_air_components_without_light": 0,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/house_longhouse.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "49 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "49 columns have elevated blocks but no local foundation; inspect intentional overhangs"
+        ],
+        "unsupported_columns": 49,
+        "enclosed_air_components_without_light": 0,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/house_townhouse.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "47 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "47 columns have elevated blocks but no local foundation; inspect intentional overhangs"
+        ],
+        "unsupported_columns": 47,
+        "enclosed_air_components_without_light": 0,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/lantern_post.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "1 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "1 columns have elevated blocks but no local foundation; inspect intentional overhangs"
+        ],
+        "unsupported_columns": 1,
+        "enclosed_air_components_without_light": 0,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/orchard.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "628 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "54 enclosed air components have no adjacent light block; verify in game",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "628 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "54 enclosed air components have no adjacent light block; verify in game"
+        ],
+        "unsupported_columns": 628,
+        "enclosed_air_components_without_light": 54,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/ruins.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "1507 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "1 enclosed air components have no adjacent light block; verify in game",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "1507 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "1 enclosed air components have no adjacent light block; verify in game"
+        ],
+        "unsupported_columns": 1507,
+        "enclosed_air_components_without_light": 1,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/small_town.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "4 enclosed air components have no adjacent light block; verify in game",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "4 enclosed air components have no adjacent light block; verify in game"
+        ],
+        "unsupported_columns": 0,
+        "enclosed_air_components_without_light": 4,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/statue.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "10 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "10 columns have elevated blocks but no local foundation; inspect intentional overhangs"
+        ],
+        "unsupported_columns": 10,
+        "enclosed_air_components_without_light": 0,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/stone_bridge.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "270 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "270 columns have elevated blocks but no local foundation; inspect intentional overhangs"
+        ],
+        "unsupported_columns": 270,
+        "enclosed_air_components_without_light": 0,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/village_farm.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "255 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "255 columns have elevated blocks but no local foundation; inspect intentional overhangs"
+        ],
+        "unsupported_columns": 255,
+        "enclosed_air_components_without_light": 0,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/village_fisher.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "223 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "223 columns have elevated blocks but no local foundation; inspect intentional overhangs"
+        ],
+        "unsupported_columns": 223,
+        "enclosed_air_components_without_light": 0,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/village_forest.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "467 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "8 enclosed air components have no adjacent light block; verify in game",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "467 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "8 enclosed air components have no adjacent light block; verify in game"
+        ],
+        "unsupported_columns": 467,
+        "enclosed_air_components_without_light": 8,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/village_miner.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "339 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "339 columns have elevated blocks but no local foundation; inspect intentional overhangs"
+        ],
+        "unsupported_columns": 339,
+        "enclosed_air_components_without_light": 0,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/village_rancher.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "227 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "227 columns have elevated blocks but no local foundation; inspect intentional overhangs"
+        ],
+        "unsupported_columns": 227,
+        "enclosed_air_components_without_light": 0,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/village_vineyard.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "340 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "340 columns have elevated blocks but no local foundation; inspect intentional overhangs"
+        ],
+        "unsupported_columns": 340,
+        "enclosed_air_components_without_light": 0,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/watchtower.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "3 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "3 columns have elevated blocks but no local foundation; inspect intentional overhangs"
+        ],
+        "unsupported_columns": 3,
+        "enclosed_air_components_without_light": 0,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/well.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "39 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "39 columns have elevated blocks but no local foundation; inspect intentional overhangs"
+        ],
+        "unsupported_columns": 39,
+        "enclosed_air_components_without_light": 0,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/windmill.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "22 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "22 columns have elevated blocks but no local foundation; inspect intentional overhangs"
+        ],
+        "unsupported_columns": 22,
+        "enclosed_air_components_without_light": 0,
+        "manual_in_game_light_check_required": true
+      },
+      {
+        "file": "output/schem/windmill_large.schem",
+        "passed": true,
+        "verification_complete": false,
+        "pending": [
+          "54 columns have elevated blocks but no local foundation; inspect intentional overhangs",
+          "in-game foundation and lighting review required"
+        ],
+        "warnings": [
+          "54 columns have elevated blocks but no local foundation; inspect intentional overhangs"
+        ],
+        "unsupported_columns": 54,
+        "enclosed_air_components_without_light": 0,
+        "manual_in_game_light_check_required": true
+      }
+    ],
+    "pending": true
+  },
+  "checks_passed": true,
+  "passed": false,
+  "pending": true
+}

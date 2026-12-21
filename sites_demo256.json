@@ -1,0 +1,162 @@
+{
+  "status": "demo_only_not_a_world_selection",
+  "kingdom": "Aeria",
+  "config": {
+    "seed": 184729,
+    "kingdom_size": 256,
+    "margin": 32,
+    "origin_x": 0,
+    "origin_z": 0,
+    "minecraft_version": "1.21",
+    "data_version": 3953
+  },
+  "coordinate_convention": "Minecraft Java: +X east, +Z south, +Y up",
+  "sites": [
+    {
+      "id": "capital-01",
+      "kind": "capital",
+      "name": "Kota Mahkota Angin",
+      "x": 112,
+      "y": 80,
+      "z": 112,
+      "radius": 114,
+      "biome": "minecraft:plains",
+      "score": 6.1041,
+      "rotation": 180,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 28,
+        "grid_z": 28
+      },
+      "module": "capital",
+      "footprint": {
+        "width": 160,
+        "depth": 160
+      }
+    },
+    {
+      "id": "watchtower-01",
+      "kind": "watchtower",
+      "name": "Watch",
+      "x": 48,
+      "y": 128,
+      "z": 212,
+      "radius": 11,
+      "biome": "minecraft:forest",
+      "score": 3.8206,
+      "rotation": 0,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 12,
+        "grid_z": 53
+      },
+      "module": "watchtower",
+      "footprint": {
+        "width": 15,
+        "depth": 15
+      }
+    },
+    {
+      "id": "watchtower-02",
+      "kind": "watchtower",
+      "name": "Beacon",
+      "x": 212,
+      "y": 74,
+      "z": 136,
+      "radius": 11,
+      "biome": "minecraft:plains",
+      "score": 2.418,
+      "rotation": 270,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 53,
+        "grid_z": 34
+      },
+      "module": "watchtower",
+      "footprint": {
+        "width": 15,
+        "depth": 15
+      }
+    },
+    {
+      "id": "watchtower-03",
+      "kind": "watchtower",
+      "name": "Lookout",
+      "x": 212,
+      "y": 78,
+      "z": 92,
+      "radius": 11,
+      "biome": "minecraft:plains",
+      "score": 2.4085,
+      "rotation": 0,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 53,
+        "grid_z": 23
+      },
+      "module": "watchtower",
+      "footprint": {
+        "width": 15,
+        "depth": 15
+      }
+    },
+    {
+      "id": "watchtower-04",
+      "kind": "watchtower",
+      "name": "Sentri",
+      "x": 184,
+      "y": 72,
+      "z": 212,
+      "radius": 11,
+      "biome": "minecraft:plains",
+      "score": 2.3551,
+      "rotation": 270,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 46,
+        "grid_z": 53
+      },
+      "module": "watchtower",
+      "footprint": {
+        "width": 15,
+        "depth": 15
+      }
+    },
+    {
+      "id": "watchtower-05",
+      "kind": "watchtower",
+      "name": "Aegis",
+      "x": 212,
+      "y": 73,
+      "z": 164,
+      "radius": 11,
+      "biome": "minecraft:plains",
+      "score": 2.3523,
+      "rotation": 90,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 53,
+        "grid_z": 41
+      },
+      "module": "watchtower",
+      "footprint": {
+        "width": 15,
+        "depth": 15
+      }
+    }
+  ],
+  "warnings": [
+    "castle: selected 0 of requested 1; increase terrain coverage or reduce spacing",
+    "village: selected 0 of requested 3; increase terrain coverage or reduce spacing",
+    "windmill: selected 0 of requested 2; increase terrain coverage or reduce spacing",
+    "fort: selected 0 of requested 2; increase terrain coverage or reduce spacing",
+    "ruins: selected 0 of requested 2; increase terrain coverage or reduce spacing",
+    "landmark: selected 0 of requested 2; increase terrain coverage or reduce spacing"
+  ],
+  "metrics": {
+    "grid_cells": 4096.0,
+    "seen_fraction": 1.0,
+    "site_count": 6.0,
+    "water_fraction": 0.007568359375
+  }
+}

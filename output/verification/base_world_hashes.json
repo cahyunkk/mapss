@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "checked_files": 15,
+  "manifest": "output/verification/base-world-sha256.txt",
+  "world": "base_world/vanilla",
+  "note": "Read-only disposable world; hash verification does not make it a final kingdom world."
+}

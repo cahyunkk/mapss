@@ -1,0 +1,42 @@
+{
+  "world": {
+    "world": "base_world/vanilla",
+    "passed": true,
+    "errors": [],
+    "warnings": [
+      "1364 partial chunks skipped for terrain analysis"
+    ],
+    "regions_read": 4,
+    "chunks_read": 1764,
+    "full_chunks": 400,
+    "partial_chunks": 1364,
+    "chunk_statuses": {
+      "minecraft:biomes": 100,
+      "minecraft:carvers": 92,
+      "minecraft:full": 400,
+      "minecraft:initialize_light": 84,
+      "minecraft:structure_starts": 1088
+    },
+    "invalid_blocks": {},
+    "world_border": "default",
+    "world_border_custom": false,
+    "world_border_details": {
+      "status": "default",
+      "custom": false,
+      "tags": [],
+      "non_default": [],
+      "present": [
+        "BorderCenterX",
+        "BorderCenterZ",
+        "BorderDamagePerBlock",
+        "BorderSafeZone",
+        "BorderSize",
+        "BorderSizeLerpTarget",
+        "BorderSizeLerpTime",
+        "BorderWarningBlocks",
+        "BorderWarningTime"
+      ]
+    }
+  },
+  "passed": true
+}
