@@ -1,0 +1,14 @@
+.venv/
+.tools/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.log
+base_world/*
+output/world/*
+!output/world/README.md
+output/base_world/
+output/analysis/*.npz
+output/demo/*.npz
+output/fawe/

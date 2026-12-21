@@ -1,0 +1,531 @@
+{
+  "status": "demo_only_not_a_world_selection",
+  "kingdom": "Aeria",
+  "config": {
+    "seed": 184729,
+    "kingdom_size": 512,
+    "margin": 64,
+    "origin_x": 0,
+    "origin_z": 0,
+    "minecraft_version": "1.21",
+    "data_version": 3953
+  },
+  "coordinate_convention": "Minecraft Java: +X east, +Z south, +Y up",
+  "sites": [
+    {
+      "id": "capital-01",
+      "kind": "capital",
+      "name": "Kota Mahkota Angin",
+      "x": 128,
+      "y": 74,
+      "z": 224,
+      "radius": 114,
+      "biome": "minecraft:forest",
+      "score": 6.8387,
+      "rotation": 180,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 32,
+        "grid_z": 56
+      },
+      "module": "capital",
+      "footprint": {
+        "width": 160,
+        "depth": 160
+      }
+    },
+    {
+      "id": "castle-01",
+      "kind": "castle",
+      "name": "Kastil Vaeloria",
+      "x": 360,
+      "y": 113,
+      "z": 160,
+      "radius": 71,
+      "biome": "minecraft:forest",
+      "score": 5.5343,
+      "rotation": 270,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 90,
+        "grid_z": 40
+      },
+      "module": "castle_vaeloria",
+      "footprint": {
+        "width": 100,
+        "depth": 100
+      }
+    },
+    {
+      "id": "cathedral-01",
+      "kind": "cathedral",
+      "name": "Katedral Aeria",
+      "x": 224,
+      "y": 73,
+      "z": 376,
+      "radius": 70,
+      "biome": "minecraft:plains",
+      "score": 7.5302,
+      "rotation": 0,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 56,
+        "grid_z": 94
+      },
+      "module": "cathedral_aeria",
+      "footprint": {
+        "width": 78,
+        "depth": 114
+      }
+    },
+    {
+      "id": "fort-01",
+      "kind": "fort",
+      "name": "Benteng",
+      "x": 424,
+      "y": 71,
+      "z": 436,
+      "radius": 40,
+      "biome": "minecraft:plains",
+      "score": 2.3655,
+      "rotation": 180,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 106,
+        "grid_z": 109
+      },
+      "module": "fort",
+      "footprint": {
+        "width": 56,
+        "depth": 56
+      }
+    },
+    {
+      "id": "fort-02",
+      "kind": "fort",
+      "name": "Pos Penjaga",
+      "x": 424,
+      "y": 71,
+      "z": 272,
+      "radius": 40,
+      "biome": "minecraft:forest",
+      "score": 2.2977,
+      "rotation": 90,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 106,
+        "grid_z": 68
+      },
+      "module": "fort",
+      "footprint": {
+        "width": 56,
+        "depth": 56
+      }
+    },
+    {
+      "id": "landmark-01",
+      "kind": "landmark",
+      "name": "Pohon Raksasa Aeria",
+      "x": 144,
+      "y": 77,
+      "z": 76,
+      "radius": 25,
+      "biome": "minecraft:plains",
+      "score": 2.1507,
+      "rotation": 0,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 36,
+        "grid_z": 19
+      },
+      "module": "crystal_tower",
+      "footprint": {
+        "width": 35,
+        "depth": 35
+      }
+    },
+    {
+      "id": "landmark-02",
+      "kind": "landmark",
+      "name": "Menara Kristal",
+      "x": 240,
+      "y": 72,
+      "z": 84,
+      "radius": 25,
+      "biome": "minecraft:plains",
+      "score": 2.0183,
+      "rotation": 90,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 60,
+        "grid_z": 21
+      },
+      "module": "giant_tree",
+      "footprint": {
+        "width": 35,
+        "depth": 35
+      }
+    },
+    {
+      "id": "landmark-03",
+      "kind": "landmark",
+      "name": "Patung Puncak Angin",
+      "x": 288,
+      "y": 72,
+      "z": 184,
+      "radius": 11,
+      "biome": "minecraft:forest",
+      "score": 1.9052,
+      "rotation": 180,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 72,
+        "grid_z": 46
+      },
+      "module": "statue",
+      "footprint": {
+        "width": 17,
+        "depth": 13
+      }
+    },
+    {
+      "id": "ruins-01",
+      "kind": "ruins",
+      "name": "Old Aerie",
+      "x": 440,
+      "y": 79,
+      "z": 72,
+      "radius": 36,
+      "biome": "minecraft:forest",
+      "score": 1.6191,
+      "rotation": 270,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 110,
+        "grid_z": 18
+      },
+      "module": "ruins",
+      "footprint": {
+        "width": 50,
+        "depth": 50
+      }
+    },
+    {
+      "id": "ruins-02",
+      "kind": "ruins",
+      "name": "Sunken Archive",
+      "x": 376,
+      "y": 72,
+      "z": 72,
+      "radius": 36,
+      "biome": "minecraft:forest",
+      "score": 1.5316,
+      "rotation": 0,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 94,
+        "grid_z": 18
+      },
+      "module": "ruins",
+      "footprint": {
+        "width": 50,
+        "depth": 50
+      }
+    },
+    {
+      "id": "small_town-01",
+      "kind": "small_town",
+      "name": "Benteng Pasar",
+      "x": 332,
+      "y": 71,
+      "z": 280,
+      "radius": 74,
+      "biome": "minecraft:forest",
+      "score": 4.7827,
+      "rotation": 270,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 83,
+        "grid_z": 70
+      },
+      "module": "small_town",
+      "footprint": {
+        "width": 104,
+        "depth": 104
+      }
+    },
+    {
+      "id": "village-01",
+      "kind": "village",
+      "name": "Alderbrook",
+      "x": 328,
+      "y": 69,
+      "z": 396,
+      "radius": 73,
+      "biome": "minecraft:plains",
+      "score": 4.111,
+      "rotation": 180,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 82,
+        "grid_z": 99
+      },
+      "module": "village_farm",
+      "footprint": {
+        "width": 103,
+        "depth": 103
+      }
+    },
+    {
+      "id": "village-02",
+      "kind": "village",
+      "name": "Nereid's Reach",
+      "x": 120,
+      "y": 85,
+      "z": 368,
+      "radius": 73,
+      "biome": "minecraft:forest",
+      "score": 3.8071,
+      "rotation": 90,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 30,
+        "grid_z": 92
+      },
+      "module": "village_fisher",
+      "footprint": {
+        "width": 103,
+        "depth": 103
+      }
+    },
+    {
+      "id": "watchtower-01",
+      "kind": "watchtower",
+      "name": "Watch",
+      "x": 228,
+      "y": 78,
+      "z": 248,
+      "radius": 11,
+      "biome": "minecraft:plains",
+      "score": 3.2656,
+      "rotation": 0,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 57,
+        "grid_z": 62
+      },
+      "module": "watchtower",
+      "footprint": {
+        "width": 15,
+        "depth": 15
+      }
+    },
+    {
+      "id": "watchtower-02",
+      "kind": "watchtower",
+      "name": "Beacon",
+      "x": 92,
+      "y": 120,
+      "z": 440,
+      "radius": 11,
+      "biome": "minecraft:forest",
+      "score": 3.2243,
+      "rotation": 270,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 23,
+        "grid_z": 110
+      },
+      "module": "watchtower",
+      "footprint": {
+        "width": 15,
+        "depth": 15
+      }
+    },
+    {
+      "id": "watchtower-03",
+      "kind": "watchtower",
+      "name": "Lookout",
+      "x": 228,
+      "y": 72,
+      "z": 216,
+      "radius": 11,
+      "biome": "minecraft:plains",
+      "score": 2.9756,
+      "rotation": 0,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 57,
+        "grid_z": 54
+      },
+      "module": "watchtower",
+      "footprint": {
+        "width": 15,
+        "depth": 15
+      }
+    },
+    {
+      "id": "watchtower-04",
+      "kind": "watchtower",
+      "name": "Sentri",
+      "x": 228,
+      "y": 71,
+      "z": 184,
+      "radius": 11,
+      "biome": "minecraft:plains",
+      "score": 2.9485,
+      "rotation": 270,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 57,
+        "grid_z": 46
+      },
+      "module": "watchtower",
+      "footprint": {
+        "width": 15,
+        "depth": 15
+      }
+    },
+    {
+      "id": "watchtower-05",
+      "kind": "watchtower",
+      "name": "Aegis",
+      "x": 96,
+      "y": 79,
+      "z": 96,
+      "radius": 11,
+      "biome": "minecraft:plains",
+      "score": 2.7937,
+      "rotation": 90,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 24,
+        "grid_z": 24
+      },
+      "module": "watchtower",
+      "footprint": {
+        "width": 15,
+        "depth": 15
+      }
+    },
+    {
+      "id": "watchtower-06",
+      "kind": "watchtower",
+      "name": "Farmark",
+      "x": 400,
+      "y": 72,
+      "z": 388,
+      "radius": 11,
+      "biome": "minecraft:plains",
+      "score": 2.7712,
+      "rotation": 0,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 100,
+        "grid_z": 97
+      },
+      "module": "watchtower",
+      "footprint": {
+        "width": 15,
+        "depth": 15
+      }
+    },
+    {
+      "id": "watchtower-07",
+      "kind": "watchtower",
+      "name": "Watch",
+      "x": 400,
+      "y": 72,
+      "z": 356,
+      "radius": 11,
+      "biome": "minecraft:plains",
+      "score": 2.6621,
+      "rotation": 90,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 100,
+        "grid_z": 89
+      },
+      "module": "watchtower",
+      "footprint": {
+        "width": 15,
+        "depth": 15
+      }
+    },
+    {
+      "id": "windmill-01",
+      "kind": "windmill",
+      "name": "Galecrest",
+      "x": 240,
+      "y": 80,
+      "z": 288,
+      "radius": 25,
+      "biome": "minecraft:plains",
+      "score": 3.297,
+      "rotation": 90,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 60,
+        "grid_z": 72
+      },
+      "module": "windmill",
+      "footprint": {
+        "width": 35,
+        "depth": 35
+      }
+    },
+    {
+      "id": "windmill-02",
+      "kind": "windmill",
+      "name": "Westwind Rise",
+      "x": 244,
+      "y": 70,
+      "z": 136,
+      "radius": 32,
+      "biome": "minecraft:plains",
+      "score": 2.9876,
+      "rotation": 270,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 61,
+        "grid_z": 34
+      },
+      "module": "windmill_large",
+      "footprint": {
+        "width": 45,
+        "depth": 45
+      }
+    },
+    {
+      "id": "windmill-03",
+      "kind": "windmill",
+      "name": "Cloudmill",
+      "x": 192,
+      "y": 73,
+      "z": 112,
+      "radius": 25,
+      "biome": "minecraft:plains",
+      "score": 2.9351,
+      "rotation": 270,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 48,
+        "grid_z": 28
+      },
+      "module": "windmill",
+      "footprint": {
+        "width": 35,
+        "depth": 35
+      }
+    }
+  ],
+  "warnings": [
+    "village: selected 2 of requested 5; increase terrain coverage or reduce spacing"
+  ],
+  "metrics": {
+    "grid_cells": 16384.0,
+    "seen_fraction": 1.0,
+    "site_count": 23.0,
+    "water_fraction": 0.009765625
+  }
+}

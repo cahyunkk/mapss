@@ -1,0 +1,23 @@
+{
+  "world": ".tools/recovery-991827-server/world",
+  "level_data_version": 3953,
+  "regions_read": 16,
+  "chunks_read": 9216,
+  "chunk_entries_read": 9216,
+  "partial_chunks_skipped": 0,
+  "chunk_statuses": {
+    "minecraft:full": 9216
+  },
+  "chunk_bounds": [
+    -16,
+    -16,
+    79,
+    79
+  ],
+  "sample_step": 4,
+  "detailed_blocks": true,
+  "water_analysis_complete": true,
+  "water_fraction": 0.1227145724826389,
+  "unseen_fraction": 0.0,
+  "errors": []
+}

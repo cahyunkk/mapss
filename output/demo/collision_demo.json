@@ -1,0 +1,26 @@
+{
+  "status": "demo_only_not_a_world_selection",
+  "passed": false,
+  "checks_passed": true,
+  "verification_complete": false,
+  "pending": [
+    "full-resolution per-block water/slope/foundation verification requires world data; sampled footprint checks are not in-game verification",
+    "vanilla structure collision check pending: supply base-world structure data"
+  ],
+  "errors": [],
+  "warnings": [
+    "capital-01: footprint contains surface water samples; inspect shoreline/depth and adapt terrain",
+    "full-resolution per-block water/slope/foundation verification requires world data; sampled footprint checks are not in-game verification",
+    "vanilla structure collision check pending: supply base-world structure data"
+  ],
+  "overlaps": [],
+  "site_count": 23,
+  "footprint_method": "exact_rotated_rectangles",
+  "footprint_fallback_sites": [],
+  "terrain_check_scope": "sampled_footprints",
+  "terrain_sample_step": 4,
+  "sampled_water_sites": [
+    "capital-01"
+  ],
+  "demo": true
+}

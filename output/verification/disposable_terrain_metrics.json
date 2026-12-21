@@ -1,0 +1,21 @@
+{
+  "world": "base_world/vanilla",
+  "level_data_version": 3953,
+  "regions_read": 4,
+  "chunks_read": 256,
+  "chunk_entries_read": 256,
+  "partial_chunks_skipped": 0,
+  "chunk_statuses": {
+    "minecraft:full": 256
+  },
+  "chunk_bounds": [
+    -8,
+    -8,
+    7,
+    7
+  ],
+  "sample_step": 4,
+  "detailed_blocks": true,
+  "unseen_fraction": 0.0,
+  "errors": []
+}

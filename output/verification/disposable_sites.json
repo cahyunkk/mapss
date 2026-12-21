@@ -1,0 +1,96 @@
+{
+  "status": "selected_from_analysis",
+  "kingdom": "Aeria",
+  "config": {
+    "seed": 184729,
+    "kingdom_size": 256,
+    "margin": 0,
+    "origin_x": -128,
+    "origin_z": -128,
+    "minecraft_version": "1.21",
+    "data_version": 3953
+  },
+  "coordinate_convention": "Minecraft Java: +X east, +Z south, +Y up",
+  "sites": [
+    {
+      "id": "capital-01",
+      "kind": "capital",
+      "name": "Kota Mahkota Angin",
+      "x": 40,
+      "y": 67,
+      "z": 56,
+      "radius": 114,
+      "biome": "minecraft:beach",
+      "score": 7.7031,
+      "rotation": 180,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 42,
+        "grid_z": 46
+      },
+      "module": "capital",
+      "footprint": {
+        "width": 160,
+        "depth": 160
+      }
+    },
+    {
+      "id": "castle-01",
+      "kind": "castle",
+      "name": "Kastil Vaeloria",
+      "x": -4,
+      "y": 65,
+      "z": -88,
+      "radius": 71,
+      "biome": "minecraft:swamp",
+      "score": 3.5341,
+      "rotation": 270,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 31,
+        "grid_z": 10
+      },
+      "module": "castle_vaeloria",
+      "footprint": {
+        "width": 100,
+        "depth": 100
+      }
+    },
+    {
+      "id": "windmill-01",
+      "kind": "windmill",
+      "name": "Galecrest",
+      "x": 80,
+      "y": 66,
+      "z": -56,
+      "radius": 25,
+      "biome": "minecraft:swamp",
+      "score": 2.9468,
+      "rotation": 90,
+      "metadata": {
+        "selection": "terrain_score",
+        "grid_x": 52,
+        "grid_z": 18
+      },
+      "module": "windmill",
+      "footprint": {
+        "width": 35,
+        "depth": 35
+      }
+    }
+  ],
+  "warnings": [
+    "village: selected 0 of requested 3; increase terrain coverage or reduce spacing",
+    "windmill: selected 1 of requested 2; increase terrain coverage or reduce spacing",
+    "watchtower: selected 0 of requested 5; increase terrain coverage or reduce spacing",
+    "fort: selected 0 of requested 2; increase terrain coverage or reduce spacing",
+    "ruins: selected 0 of requested 2; increase terrain coverage or reduce spacing",
+    "landmark: selected 0 of requested 2; increase terrain coverage or reduce spacing"
+  ],
+  "metrics": {
+    "grid_cells": 4096.0,
+    "seen_fraction": 1.0,
+    "site_count": 3.0,
+    "water_fraction": 0.705322265625
+  }
+}

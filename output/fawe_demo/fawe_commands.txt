@@ -1,0 +1,161 @@
+# Aeria FAWE GEOMETRY TEMPLATE — NOT A READY-TO-RUN SCRIPT
+# Use only on a disposable copy after all checks pass. Every command below is commented.
+# paste_xyz is the planned lower X/Z origin after rotation; it is not an assumed clipboard center.
+# Verify the clipboard origin/pivot and expected bounds with //paste -n -a before any real paste.
+# Rotation and foundation adaptation must be handled before pasting; teleporting alone does not set a pivot.
+
+# capital-01 -> capital; rotation 180 degrees
+# planned paste origin: 48 72 144; expected X/Z bounds: [48, 144, 208, 304]
+# reference pivot: 128 74 224; reference teleport: /tp 128 75 224
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# castle-01 -> castle_vaeloria; rotation 270 degrees
+# planned paste origin: 310 111 110; expected X/Z bounds: [310, 110, 410, 210]
+# reference pivot: 360 113 160; reference teleport: /tp 360 114 160
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# cathedral-01 -> cathedral_aeria; rotation 0 degrees
+# planned paste origin: 185 71 319; expected X/Z bounds: [185, 319, 263, 433]
+# reference pivot: 224 73 376; reference teleport: /tp 224 74 376
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# fort-01 -> fort; rotation 180 degrees
+# planned paste origin: 420 69 396; expected X/Z bounds: [420, 396, 476, 452]
+# reference pivot: 448 71 424; reference teleport: /tp 448 72 424
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# fort-02 -> fort; rotation 90 degrees
+# planned paste origin: 412 76 36; expected X/Z bounds: [412, 36, 468, 92]
+# reference pivot: 440 78 64; reference teleport: /tp 440 79 64
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# landmark-01 -> crystal_tower; rotation 0 degrees
+# planned paste origin: 423 76 119; expected X/Z bounds: [423, 119, 458, 154]
+# reference pivot: 440 78 136; reference teleport: /tp 440 79 136
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# landmark-02 -> giant_tree; rotation 90 degrees
+# planned paste origin: 31 74 23; expected X/Z bounds: [31, 23, 66, 58]
+# reference pivot: 48 76 40; reference teleport: /tp 48 77 40
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# landmark-03 -> statue; rotation 180 degrees
+# planned paste origin: 424 69 250; expected X/Z bounds: [424, 250, 441, 263]
+# reference pivot: 432 71 256; reference teleport: /tp 432 72 256
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# ruins-01 -> ruins; rotation 270 degrees
+# planned paste origin: 343 70 47; expected X/Z bounds: [343, 47, 393, 97]
+# reference pivot: 368 72 72; reference teleport: /tp 368 73 72
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# ruins-02 -> ruins; rotation 0 degrees
+# planned paste origin: 423 71 175; expected X/Z bounds: [423, 175, 473, 225]
+# reference pivot: 448 73 200; reference teleport: /tp 448 74 200
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# small_town-01 -> small_town; rotation 270 degrees
+# planned paste origin: 276 68 228; expected X/Z bounds: [276, 228, 380, 332]
+# reference pivot: 328 70 280; reference teleport: /tp 328 71 280
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# village-01 -> village_farm; rotation 180 degrees
+# planned paste origin: 93 75 29; expected X/Z bounds: [93, 29, 196, 132]
+# reference pivot: 144 77 80; reference teleport: /tp 144 78 80
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# village-02 -> village_fisher; rotation 90 degrees
+# planned paste origin: 277 67 349; expected X/Z bounds: [277, 349, 380, 452]
+# reference pivot: 328 69 400; reference teleport: /tp 328 70 400
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# village-03 -> village_vineyard; rotation 270 degrees
+# planned paste origin: 69 83 317; expected X/Z bounds: [69, 317, 172, 420]
+# reference pivot: 120 85 368; reference teleport: /tp 120 86 368
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# village-04 -> village_miner; rotation 180 degrees
+# planned paste origin: 397 67 277; expected X/Z bounds: [397, 277, 500, 380]
+# reference pivot: 448 69 328; reference teleport: /tp 448 70 328
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# village-05 -> village_rancher; rotation 270 degrees
+# planned paste origin: 213 68 -11; expected X/Z bounds: [213, -11, 316, 92]
+# reference pivot: 264 70 40; reference teleport: /tp 264 71 40
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# watchtower-01 -> watchtower; rotation 0 degrees
+# planned paste origin: 225 76 241; expected X/Z bounds: [225, 241, 240, 256]
+# reference pivot: 232 78 248; reference teleport: /tp 232 79 248
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# watchtower-02 -> watchtower; rotation 270 degrees
+# planned paste origin: 89 117 433; expected X/Z bounds: [89, 433, 104, 448]
+# reference pivot: 96 119 440; reference teleport: /tp 96 120 440
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# watchtower-03 -> watchtower; rotation 0 degrees
+# planned paste origin: 393 69 393; expected X/Z bounds: [393, 393, 408, 408]
+# reference pivot: 400 71 400; reference teleport: /tp 400 72 400
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# watchtower-04 -> watchtower; rotation 270 degrees
+# planned paste origin: 57 104 433; expected X/Z bounds: [57, 433, 72, 448]
+# reference pivot: 64 106 440; reference teleport: /tp 64 107 440
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# watchtower-05 -> watchtower; rotation 90 degrees
+# planned paste origin: 281 69 193; expected X/Z bounds: [281, 193, 296, 208]
+# reference pivot: 288 71 200; reference teleport: /tp 288 72 200
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# watchtower-06 -> watchtower; rotation 0 degrees
+# planned paste origin: 121 96 433; expected X/Z bounds: [121, 433, 136, 448]
+# reference pivot: 128 98 440; reference teleport: /tp 128 99 440
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# watchtower-07 -> watchtower; rotation 90 degrees
+# planned paste origin: 65 77 81; expected X/Z bounds: [65, 81, 80, 96]
+# reference pivot: 72 79 88; reference teleport: /tp 72 80 88
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# windmill-01 -> windmill; rotation 90 degrees
+# planned paste origin: 223 78 271; expected X/Z bounds: [223, 271, 258, 306]
+# reference pivot: 240 80 288; reference teleport: /tp 240 81 288
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# windmill-02 -> windmill_large; rotation 270 degrees
+# planned paste origin: 226 67 106; expected X/Z bounds: [226, 106, 271, 151]
+# reference pivot: 248 69 128; reference teleport: /tp 248 70 128
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
+
+# windmill-03 -> windmill; rotation 270 degrees
+# planned paste origin: 223 70 167; expected X/Z bounds: [223, 167, 258, 202]
+# reference pivot: 240 72 184; reference teleport: /tp 240 73 184
+# Load the module, apply the recorded rotation with FAWE, and verify its clipboard pivot on a copy.
+# Preview with //paste -n -a; only after reviewing bounds/foundation run //paste -a.
