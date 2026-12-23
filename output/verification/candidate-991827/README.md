@@ -37,9 +37,32 @@ per-block shoreline audit.
 
 **`paste_allowed=false` and `verification_complete=false`.**
 
-Required before paste: terrain adaptation, foundation/floating-block checks,
-vanilla-structure collision review, protected-border identity and outside-chunk
-continuity checks, FAWE clipboard/no-paste verification, and in-game review.
+Required before paste: apply the terrain adaptation plan to a working world
+copy, then repeat foundation/floating-block checks, vanilla-structure collision
+review, protected-border identity and outside-chunk continuity checks, FAWE
+clipboard/no-paste verification, and in-game review.
+
+## Offline adaptation plan (not applied)
+
+`adaptation/` contains a separate, reproducible plan generated from the saved
+full-resolution grid. It uses a one-block flat margin and a two-block blend,
+protects the kingdom border and all margin/outside cells, and leaves the source
+NPZ unchanged.
+
+```bash
+.venv/bin/python analysis/terrain_adaptation.py \
+  --sites output/verification/candidate-991827/sites.json \
+  --terrain output/verification/candidate-991827/terrain-fullres.npz \
+  --output-dir output/verification/candidate-991827/adaptation \
+  --flat-margin 1 --blend-width 2
+```
+
+Offline result: **47/47 sites adapted in the grid**, 215,933 changed grid cells,
+25,746 water cells cleared, no unresolved sites, and no errors or sampled-water
+sites in `collision-adapted.json`. The adapted grid still has
+`passed=false` and `verification_complete=false`: **no Minecraft world was
+modified**, and foundation, vanilla-structure, border, FAWE, and in-game checks
+remain pending.
 
 ## Recovered source
 

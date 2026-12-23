@@ -45,7 +45,7 @@ Log diperbarui pada 2026-12-20 (UTC). Branch: `arena/796009c6-mapss`; base:
 
 ## Verifikasi yang benar-benar lulus
 
-- [x] `python -m unittest discover -s tests -v`: **36 test lulus**.
+- [x] `python -m unittest discover -s tests -v`: **39 test lulus**.
 - [x] Schematic round-trip untuk 32 modul; palette/block-state validation pada
   registry yang tersedia. Registry `minecraft-data@3.120.0` diverifikasi exact:
   entri npm `1.21` memetakan file `1.21.1/blocks.json`, dan compact mapping
@@ -67,6 +67,12 @@ Log diperbarui pada 2026-12-20 (UTC). Branch: `arena/796009c6-mapss`; base:
   hasil regenerasi, bukan hasil original artifact yang hilang. Candidate tetap dipertahankan
   dengan terrain adaptation wajib; `paste_allowed=false`. Artifact non-ignored ada di
   `output/verification/candidate-991827/`.
+- [x] Offline adaptation plan untuk candidate 47 situs dibuat tanpa mengubah
+  world: `output/verification/candidate-991827/adaptation/`. Grid hasil plan
+  memiliki 47/47 situs teradaptasi, 215.933 changed cells, 25.746 water cells
+  cleared, 0 unresolved sites, dan 0 error/sampled-water pada collision offline.
+  Ini bukan world write; foundation, vanilla structure, border, FAWE, dan
+  in-game verification tetap pending.
 - [x] Paper 1.21 build 130 smoke test dengan cache offline: `status=started`,
   `passed=true`, server mencapai `Done` dan berhenti bersih.
 - [x] Primitive regression tests: varints, large palette, inverse rotation with
@@ -83,8 +89,9 @@ Log diperbarui pada 2026-12-20 (UTC). Branch: `arena/796009c6-mapss`; base:
   pada seluruh area final.
 - [ ] LZ4 compression type 4 dan external `.mcc` chunks; gunakan
   `region-file-compression=deflate` atau konversi melalui server terlebih dahulu.
-- [ ] Vanilla structure collision, real terrain water/slope/foundation checks untuk
-  seluruh situs final, protected-border identity, outside-chunk continuity, dan
+- [ ] Terapkan adaptation plan pada working world copy dan ulangi real terrain
+  water/slope/foundation checks untuk seluruh situs final; periksa vanilla
+  structure collision, protected-border identity, outside-chunk continuity, dan
   tree/nature checks.
 - [ ] FAWE compatibility/loading/paste pada salinan dunia dan in-game
   lighting/mob/texture/rotation review. Paper headless startup pada disposable
@@ -100,8 +107,8 @@ mengartikan demo atau schematic validation sebagai world completion.
 
 ## Berikutnya
 
-1. Adaptasi terrain candidate 47 situs berdasarkan 22 slope errors dan 16
-   sampled-water sites tanpa mengganti layout menjadi kandidat reduksi.
+1. Terapkan adaptation plan offline pada working world copy tanpa mengganti
+   layout 47 situs, lalu ulangi collision dan terrain audit pada world nyata.
 2. Periksa foundation/floating blocks, vanilla structure collision, protected-border
    identity, outside-chunk continuity, dan tree/nature pada world nyata.
 3. Dapatkan FAWE yang kompatibel dengan Paper 1.21, load schematic, dan terapkan

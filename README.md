@@ -16,8 +16,10 @@ layouts, and generators in this repository are original.
 > Candidate terrain seed **991827**, origin **(0,0)** telah dianalisis sebagai
 > disposable: 9.216/9.216 chunk full dan layout 47 situs/49 road requests
 > disimpan sebagai candidate dengan terrain adaptation wajib. Audit step 1
-> masih menemukan slope ekstrem pada sebagian footprint; candidate ini bukan
-> world final dan `sites.json` root tetap `pending_world_analysis`.
+> menemukan slope ekstrem dan water samples; offline adaptation plan sudah
+> dibuat di `output/verification/candidate-991827/adaptation/`, tetapi world
+> belum diubah dan verifikasi final tetap pending. `sites.json` root tetap
+> `pending_world_analysis`.
 
 ## Apa yang sudah tersedia
 
@@ -48,13 +50,13 @@ layouts, and generators in this repository are original.
 
 | Pemeriksaan | Status saat penulisan README |
 |---|---|
-| Unit tests (`unittest`) | **36 tes lulus**; jalankan ulang perintah di bawah |
+| Unit tests (`unittest`) | **39 tes lulus**; jalankan ulang perintah di bawah |
 | Schematic round-trip dan Java block registry | 32 modul dibangun dan dibaca ulang tanpa mismatch |
 | Exact 1.21 registry provenance | `minecraft-data@3.120.0`: npm entry `1.21` memetakan `1.21.1/blocks.json`; **1.060/1.060 compact entries exact match** |
 | Footprint/rotation audit | Katedral `78×114` mempunyai conservative circumradius 70; collision exact memakai rotated rectangles, termasuk edge-touch dan manifest mismatch tests |
 | Demo synthetic 512 | 23 situs, 25 road requests, 0 footprint overlap pada check offline; verifikasi vanilla dan footprint-wide terrain tetap pending |
 | Demo synthetic 256 | 6 situs, 8 road requests; tetap synthetic, bukan koordinat final |
-| Candidate terrain seed 991827 | Origin `(0,0)`; **9.216 chunk full**, 47 situs/49 road requests; collision step 4 lulus untuk check yang dijalankan, tetapi audit step 1 memerlukan terrain adaptation |
+| Candidate terrain seed 991827 | Origin `(0,0)`; **9.216 chunk full**, 47 situs/49 road requests; offline adaptation plan tersedia, tetapi world belum diubah dan audit final tetap pending |
 | Preview visual | Top-down dan isometric landmark sudah diperiksa dan direvisi |
 | World validator pada world vanilla nyata | **Lulus format** pada world disposable: DataVersion 3953, 400 chunk full, 1.364 chunk parsial dipisahkan; bukan validasi kingdom final |
 | Analisis terrain nyata | **Disposable 256×256**: 256/256 chunk full, 3 situs/2 road requests; warning karena area kecil, bukan koordinat final |
@@ -106,7 +108,7 @@ output/demo/
 ```text
 PLAN.md, PROGRESS.md, README.md
 core/          config, blocks, builder, schematic, terrain_adapt, world_io
-analysis/      analyze_world, site_selection, roads, synthetic demo
+analysis/      analyze_world, site_selection, roads, offline terrain adaptation, synthetic demo
 data/          compact Java block/property registry and provenance
 generators/    houses, towers, villages, trees, fields, decor
 landmarks/     capital, castle, cathedral, gates, clock, ruins, crystal, etc.
@@ -125,8 +127,8 @@ default kingdom adalah `[0,1024) × [0,1024)` dengan margin 256 blok. Candidate
 terrain memakai seed `991827`, origin `(0,0)`, dan disimpan terpisah di
 `output/verification/candidate-991827/`; ini **bukan pemilihan world final**.
 Analisis disposable awal memakai seed `184729` dan area 256×256 di sekitar
-`(-128,-128)`. Posisi final dan terrain adaptation harus diselesaikan sebelum
-candidate dipromosikan ke `sites.json` root.
+`(-128,-128)`. Posisi final dan penerapan terrain adaptation pada working world
+harus diselesaikan sebelum candidate dipromosikan ke `sites.json` root.
 
 Modul menggunakan local `y=0` sebagai lapisan fondasi terendah. Placement plan
 memakai offset fondasi `-2`; sebelum paste, sesuaikan dengan terrain nyata dan
@@ -144,7 +146,7 @@ pastikan fondasi menyentuh tanah tanpa floating blocks.
 | Demo synthetic | `sites_demo.json` (512: 23 situs) hanya untuk test algoritma |
 
 Ringkasan: 32 schematic original, reader/writer Sponge v2, analyzer Anvil,
-generator berparameter, **36 test lulus**, dan seluruh preview landmark telah
+generator berparameter, **39 test lulus**, dan seluruh preview landmark telah
 diperiksa. Paper smoke test pada world disposable **lulus**; dunia final, seed
 final, koordinat final, terrain adaptation, FAWE paste, dan verifikasi in-game
 **belum selesai**.

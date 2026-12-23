@@ -1,0 +1,22 @@
+{
+  "status": "adaptation_planned_not_applied",
+  "passed": false,
+  "checks_passed": true,
+  "verification_complete": false,
+  "pending": [
+    "foundation and in-game terrain verification remain pending; full-resolution footprint water/slope checks are not in-game verification",
+    "vanilla structure collision check pending: supply base-world structure data"
+  ],
+  "errors": [],
+  "warnings": [
+    "foundation and in-game terrain verification remain pending; full-resolution footprint water/slope checks are not in-game verification",
+    "vanilla structure collision check pending: supply base-world structure data"
+  ],
+  "overlaps": [],
+  "site_count": 47,
+  "footprint_method": "exact_rotated_rectangles",
+  "footprint_fallback_sites": [],
+  "terrain_check_scope": "full_resolution_footprints",
+  "terrain_sample_step": 1,
+  "sampled_water_sites": []
+}
