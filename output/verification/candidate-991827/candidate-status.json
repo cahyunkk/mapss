@@ -29,11 +29,26 @@
     "fullres_sampled_water_site_count": 16,
     "fullres_scope": "full_resolution_footprints"
   },
+  "adaptation": {
+    "status": "offline_plan_not_applied",
+    "output_dir": "output/verification/candidate-991827/adaptation",
+    "flat_margin": 1,
+    "blend_width": 2,
+    "changed_cells": 215933,
+    "water_cleared_cells": 25746,
+    "unresolved_sites": [],
+    "offline_collision_checks_passed": true,
+    "offline_collision_error_count": 0,
+    "offline_sampled_water_site_count": 0,
+    "world_modified": false,
+    "paste_allowed": false,
+    "verification_complete": false
+  },
   "paste_allowed": false,
   "verification_complete": false,
   "root_sites_json_status": "pending_world_analysis",
   "required_before_paste": [
-    "terrain adaptation for slope and shoreline findings",
+    "apply the offline terrain adaptation plan to a working world copy and re-audit it",
     "foundation and floating-block verification",
     "vanilla structure collision review",
     "protected-border identity and outside-chunk continuity checks",
@@ -46,6 +61,9 @@
     "fullres_collision": "collision-fullres.json",
     "step4_terrain": "terrain-step4.npz",
     "fullres_terrain": "terrain-fullres.npz",
+    "adaptation_plan": "adaptation/adaptation-plan.json",
+    "adaptation_grid": "adaptation/terrain-adapted.npz",
+    "adaptation_collision": "adaptation/collision-adapted.json",
     "world_hashes": "world-hashes.json"
   }
 }

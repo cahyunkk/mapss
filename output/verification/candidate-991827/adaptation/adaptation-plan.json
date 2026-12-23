@@ -1,0 +1,1917 @@
+{
+  "status": "offline_adaptation_plan_not_applied",
+  "site_count": 47,
+  "parameters": {
+    "flat_margin": 1,
+    "blend_width": 2,
+    "border_width": 16,
+    "sample_step": 1
+  },
+  "changed_cells": 215933,
+  "height_changed_cells": 204117,
+  "water_cleared_cells": 25746,
+  "trees_cleared_cells": 79436,
+  "protected_cells": 1375232,
+  "original_grid_unchanged": true,
+  "protected_terrain_unchanged": true,
+  "components": [
+    {
+      "site_ids": [
+        "capital-01"
+      ],
+      "target_y": 65,
+      "inner_bounds": [
+        [
+          203,
+          447,
+          365,
+          609
+        ]
+      ],
+      "outer_bounds": [
+        [
+          201,
+          445,
+          367,
+          611
+        ]
+      ],
+      "changed_cells": 25814,
+      "water_cleared_cells": 3088,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "castle-01"
+      ],
+      "target_y": 63,
+      "inner_bounds": [
+        [
+          433,
+          569,
+          535,
+          671
+        ]
+      ],
+      "outer_bounds": [
+        [
+          431,
+          567,
+          537,
+          673
+        ]
+      ],
+      "changed_cells": 9492,
+      "water_cleared_cells": 3895,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "cathedral-01"
+      ],
+      "target_y": 64,
+      "inner_bounds": [
+        [
+          280,
+          294,
+          360,
+          410
+        ]
+      ],
+      "outer_bounds": [
+        [
+          278,
+          292,
+          362,
+          412
+        ]
+      ],
+      "changed_cells": 9436,
+      "water_cleared_cells": 3173,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "fort-01"
+      ],
+      "target_y": 67,
+      "inner_bounds": [
+        [
+          299,
+          223,
+          357,
+          281
+        ]
+      ],
+      "outer_bounds": [
+        [
+          297,
+          221,
+          359,
+          283
+        ]
+      ],
+      "changed_cells": 3464,
+      "water_cleared_cells": 327,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "fort-02"
+      ],
+      "target_y": 67,
+      "inner_bounds": [
+        [
+          355,
+          619,
+          413,
+          677
+        ]
+      ],
+      "outer_bounds": [
+        [
+          353,
+          617,
+          415,
+          679
+        ]
+      ],
+      "changed_cells": 3464,
+      "water_cleared_cells": 13,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "fort-03"
+      ],
+      "target_y": 67,
+      "inner_bounds": [
+        [
+          567,
+          215,
+          625,
+          273
+        ]
+      ],
+      "outer_bounds": [
+        [
+          565,
+          213,
+          627,
+          275
+        ]
+      ],
+      "changed_cells": 3428,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "fort-04"
+      ],
+      "target_y": 69,
+      "inner_bounds": [
+        [
+          479,
+          195,
+          537,
+          253
+        ]
+      ],
+      "outer_bounds": [
+        [
+          477,
+          193,
+          539,
+          255
+        ]
+      ],
+      "changed_cells": 3485,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "landmark-01"
+      ],
+      "target_y": 69,
+      "inner_bounds": [
+        [
+          726,
+          806,
+          763,
+          843
+        ]
+      ],
+      "outer_bounds": [
+        [
+          724,
+          804,
+          765,
+          845
+        ]
+      ],
+      "changed_cells": 1308,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "landmark-02"
+      ],
+      "target_y": 67,
+      "inner_bounds": [
+        [
+          398,
+          806,
+          435,
+          843
+        ]
+      ],
+      "outer_bounds": [
+        [
+          396,
+          804,
+          437,
+          845
+        ]
+      ],
+      "changed_cells": 1308,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "landmark-03"
+      ],
+      "target_y": 74,
+      "inner_bounds": [
+        [
+          511,
+          837,
+          530,
+          852
+        ]
+      ],
+      "outer_bounds": [
+        [
+          509,
+          835,
+          532,
+          854
+        ]
+      ],
+      "changed_cells": 334,
+      "water_cleared_cells": 1,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "ruins-01"
+      ],
+      "target_y": 130,
+      "inner_bounds": [
+        [
+          110,
+          818,
+          162,
+          870
+        ]
+      ],
+      "outer_bounds": [
+        [
+          108,
+          816,
+          164,
+          872
+        ]
+      ],
+      "changed_cells": 2745,
+      "water_cleared_cells": 5,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "ruins-02"
+      ],
+      "target_y": 116,
+      "inner_bounds": [
+        [
+          134,
+          398,
+          186,
+          450
+        ]
+      ],
+      "outer_bounds": [
+        [
+          132,
+          396,
+          188,
+          452
+        ]
+      ],
+      "changed_cells": 2847,
+      "water_cleared_cells": 3,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "ruins-03"
+      ],
+      "target_y": 122,
+      "inner_bounds": [
+        [
+          102,
+          302,
+          154,
+          354
+        ]
+      ],
+      "outer_bounds": [
+        [
+          100,
+          300,
+          156,
+          356
+        ]
+      ],
+      "changed_cells": 2892,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "ruins-04"
+      ],
+      "target_y": 135,
+      "inner_bounds": [
+        [
+          78,
+          690,
+          130,
+          742
+        ]
+      ],
+      "outer_bounds": [
+        [
+          76,
+          688,
+          132,
+          744
+        ]
+      ],
+      "changed_cells": 2777,
+      "water_cleared_cells": 1,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "ruins-05"
+      ],
+      "target_y": 115,
+      "inner_bounds": [
+        [
+          110,
+          890,
+          162,
+          942
+        ]
+      ],
+      "outer_bounds": [
+        [
+          108,
+          888,
+          164,
+          944
+        ]
+      ],
+      "changed_cells": 2891,
+      "water_cleared_cells": 1,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "small_town-01"
+      ],
+      "target_y": 65,
+      "inner_bounds": [
+        [
+          711,
+          211,
+          817,
+          317
+        ]
+      ],
+      "outer_bounds": [
+        [
+          709,
+          209,
+          819,
+          319
+        ]
+      ],
+      "changed_cells": 11302,
+      "water_cleared_cells": 2407,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "small_town-02"
+      ],
+      "target_y": 66,
+      "inner_bounds": [
+        [
+          711,
+          551,
+          817,
+          657
+        ]
+      ],
+      "outer_bounds": [
+        [
+          709,
+          549,
+          819,
+          659
+        ]
+      ],
+      "changed_cells": 10455,
+      "water_cleared_cells": 1403,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "village-01"
+      ],
+      "target_y": 68,
+      "inner_bounds": [
+        [
+          680,
+          416,
+          785,
+          521
+        ]
+      ],
+      "outer_bounds": [
+        [
+          678,
+          414,
+          787,
+          523
+        ]
+      ],
+      "changed_cells": 10222,
+      "water_cleared_cells": 492,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "village-02"
+      ],
+      "target_y": 68,
+      "inner_bounds": [
+        [
+          548,
+          556,
+          653,
+          661
+        ]
+      ],
+      "outer_bounds": [
+        [
+          546,
+          554,
+          655,
+          663
+        ]
+      ],
+      "changed_cells": 10763,
+      "water_cleared_cells": 295,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "village-03"
+      ],
+      "target_y": 63,
+      "inner_bounds": [
+        [
+          164,
+          196,
+          269,
+          301
+        ]
+      ],
+      "outer_bounds": [
+        [
+          162,
+          194,
+          271,
+          303
+        ]
+      ],
+      "changed_cells": 10252,
+      "water_cleared_cells": 5807,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "village-04"
+      ],
+      "target_y": 65,
+      "inner_bounds": [
+        [
+          716,
+          668,
+          821,
+          773
+        ]
+      ],
+      "outer_bounds": [
+        [
+          714,
+          666,
+          823,
+          775
+        ]
+      ],
+      "changed_cells": 9195,
+      "water_cleared_cells": 330,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "village-05"
+      ],
+      "target_y": 67,
+      "inner_bounds": [
+        [
+          412,
+          452,
+          517,
+          557
+        ]
+      ],
+      "outer_bounds": [
+        [
+          410,
+          450,
+          519,
+          559
+        ]
+      ],
+      "changed_cells": 11020,
+      "water_cleared_cells": 1006,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "village-06"
+      ],
+      "target_y": 68,
+      "inner_bounds": [
+        [
+          284,
+          688,
+          389,
+          793
+        ]
+      ],
+      "outer_bounds": [
+        [
+          282,
+          686,
+          391,
+          795
+        ]
+      ],
+      "changed_cells": 10345,
+      "water_cleared_cells": 3,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "village-07"
+      ],
+      "target_y": 67,
+      "inner_bounds": [
+        [
+          424,
+          684,
+          529,
+          789
+        ]
+      ],
+      "outer_bounds": [
+        [
+          422,
+          682,
+          531,
+          791
+        ]
+      ],
+      "changed_cells": 10574,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "village-08"
+      ],
+      "target_y": 69,
+      "inner_bounds": [
+        [
+          564,
+          432,
+          669,
+          537
+        ]
+      ],
+      "outer_bounds": [
+        [
+          562,
+          430,
+          671,
+          539
+        ]
+      ],
+      "changed_cells": 11149,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "village-09"
+      ],
+      "target_y": 66,
+      "inner_bounds": [
+        [
+          556,
+          724,
+          661,
+          829
+        ]
+      ],
+      "outer_bounds": [
+        [
+          554,
+          722,
+          663,
+          831
+        ]
+      ],
+      "changed_cells": 10498,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "village-10"
+      ],
+      "target_y": 67,
+      "inner_bounds": [
+        [
+          796,
+          380,
+          901,
+          485
+        ]
+      ],
+      "outer_bounds": [
+        [
+          794,
+          378,
+          903,
+          487
+        ]
+      ],
+      "changed_cells": 10358,
+      "water_cleared_cells": 3496,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "watchtower-01"
+      ],
+      "target_y": 108,
+      "inner_bounds": [
+        [
+          204,
+          808,
+          221,
+          825
+        ]
+      ],
+      "outer_bounds": [
+        [
+          202,
+          806,
+          223,
+          827
+        ]
+      ],
+      "changed_cells": 283,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "watchtower-02"
+      ],
+      "target_y": 77,
+      "inner_bounds": [
+        [
+          668,
+          548,
+          685,
+          565
+        ]
+      ],
+      "outer_bounds": [
+        [
+          666,
+          546,
+          687,
+          567
+        ]
+      ],
+      "changed_cells": 186,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "watchtower-03"
+      ],
+      "target_y": 72,
+      "inner_bounds": [
+        [
+          248,
+          412,
+          265,
+          429
+        ]
+      ],
+      "outer_bounds": [
+        [
+          246,
+          410,
+          267,
+          431
+        ]
+      ],
+      "changed_cells": 153,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "watchtower-04"
+      ],
+      "target_y": 74,
+      "inner_bounds": [
+        [
+          468,
+          300,
+          485,
+          317
+        ]
+      ],
+      "outer_bounds": [
+        [
+          466,
+          298,
+          487,
+          319
+        ]
+      ],
+      "changed_cells": 269,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "watchtower-05"
+      ],
+      "target_y": 79,
+      "inner_bounds": [
+        [
+          416,
+          340,
+          433,
+          357
+        ]
+      ],
+      "outer_bounds": [
+        [
+          414,
+          338,
+          435,
+          359
+        ]
+      ],
+      "changed_cells": 302,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "watchtower-06"
+      ],
+      "target_y": 120,
+      "inner_bounds": [
+        [
+          172,
+          740,
+          189,
+          757
+        ]
+      ],
+      "outer_bounds": [
+        [
+          170,
+          738,
+          191,
+          759
+        ]
+      ],
+      "changed_cells": 349,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "watchtower-07"
+      ],
+      "target_y": 75,
+      "inner_bounds": [
+        [
+          756,
+          368,
+          773,
+          385
+        ]
+      ],
+      "outer_bounds": [
+        [
+          754,
+          366,
+          775,
+          387
+        ]
+      ],
+      "changed_cells": 221,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "watchtower-08"
+      ],
+      "target_y": 71,
+      "inner_bounds": [
+        [
+          684,
+          608,
+          701,
+          625
+        ]
+      ],
+      "outer_bounds": [
+        [
+          682,
+          606,
+          703,
+          627
+        ]
+      ],
+      "changed_cells": 270,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "watchtower-09"
+      ],
+      "target_y": 73,
+      "inner_bounds": [
+        [
+          636,
+          400,
+          653,
+          417
+        ]
+      ],
+      "outer_bounds": [
+        [
+          634,
+          398,
+          655,
+          419
+        ]
+      ],
+      "changed_cells": 291,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "watchtower-10"
+      ],
+      "target_y": 70,
+      "inner_bounds": [
+        [
+          256,
+          688,
+          273,
+          705
+        ]
+      ],
+      "outer_bounds": [
+        [
+          254,
+          686,
+          275,
+          707
+        ]
+      ],
+      "changed_cells": 273,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "watchtower-11"
+      ],
+      "target_y": 75,
+      "inner_bounds": [
+        [
+          252,
+          312,
+          269,
+          329
+        ]
+      ],
+      "outer_bounds": [
+        [
+          250,
+          310,
+          271,
+          331
+        ]
+      ],
+      "changed_cells": 307,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "watchtower-12"
+      ],
+      "target_y": 70,
+      "inner_bounds": [
+        [
+          676,
+          728,
+          693,
+          745
+        ]
+      ],
+      "outer_bounds": [
+        [
+          674,
+          726,
+          695,
+          747
+        ]
+      ],
+      "changed_cells": 289,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "watchtower-13"
+      ],
+      "target_y": 78,
+      "inner_bounds": [
+        [
+          244,
+          756,
+          261,
+          773
+        ]
+      ],
+      "outer_bounds": [
+        [
+          242,
+          754,
+          263,
+          775
+        ]
+      ],
+      "changed_cells": 314,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "watchtower-14"
+      ],
+      "target_y": 69,
+      "inner_bounds": [
+        [
+          544,
+          324,
+          561,
+          341
+        ]
+      ],
+      "outer_bounds": [
+        [
+          542,
+          322,
+          563,
+          343
+        ]
+      ],
+      "changed_cells": 253,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "windmill-01"
+      ],
+      "target_y": 70,
+      "inner_bounds": [
+        [
+          690,
+          338,
+          727,
+          375
+        ]
+      ],
+      "outer_bounds": [
+        [
+          688,
+          336,
+          729,
+          377
+        ]
+      ],
+      "changed_cells": 1425,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "windmill-02"
+      ],
+      "target_y": 69,
+      "inner_bounds": [
+        [
+          393,
+          233,
+          440,
+          280
+        ]
+      ],
+      "outer_bounds": [
+        [
+          391,
+          231,
+          442,
+          282
+        ]
+      ],
+      "changed_cells": 1646,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "windmill-03"
+      ],
+      "target_y": 75,
+      "inner_bounds": [
+        [
+          402,
+          390,
+          439,
+          427
+        ]
+      ],
+      "outer_bounds": [
+        [
+          400,
+          388,
+          441,
+          429
+        ]
+      ],
+      "changed_cells": 1451,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "windmill-04"
+      ],
+      "target_y": 70,
+      "inner_bounds": [
+        [
+          557,
+          361,
+          604,
+          408
+        ]
+      ],
+      "outer_bounds": [
+        [
+          555,
+          359,
+          606,
+          410
+        ]
+      ],
+      "changed_cells": 2149,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "windmill-05"
+      ],
+      "target_y": 70,
+      "inner_bounds": [
+        [
+          650,
+          278,
+          687,
+          315
+        ]
+      ],
+      "outer_bounds": [
+        [
+          648,
+          276,
+          689,
+          317
+        ]
+      ],
+      "changed_cells": 1369,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    },
+    {
+      "site_ids": [
+        "windmill-06"
+      ],
+      "target_y": 71,
+      "inner_bounds": [
+        [
+          473,
+          365,
+          520,
+          412
+        ]
+      ],
+      "outer_bounds": [
+        [
+          471,
+          363,
+          522,
+          414
+        ]
+      ],
+      "changed_cells": 2315,
+      "water_cleared_cells": 0,
+      "protected_cells_skipped": 0
+    }
+  ],
+  "sites": [
+    {
+      "id": "capital-01",
+      "kind": "capital",
+      "bounds": [
+        204,
+        448,
+        364,
+        608
+      ],
+      "base_target_y": 65,
+      "target_y": 65,
+      "water_samples_before": 3030,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "castle-01",
+      "kind": "castle",
+      "bounds": [
+        434,
+        570,
+        534,
+        670
+      ],
+      "base_target_y": 63,
+      "target_y": 63,
+      "water_samples_before": 3696,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "cathedral-01",
+      "kind": "cathedral",
+      "bounds": [
+        281,
+        295,
+        359,
+        409
+      ],
+      "base_target_y": 64,
+      "target_y": 64,
+      "water_samples_before": 3118,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "fort-01",
+      "kind": "fort",
+      "bounds": [
+        300,
+        224,
+        356,
+        280
+      ],
+      "base_target_y": 67,
+      "target_y": 67,
+      "water_samples_before": 291,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "fort-02",
+      "kind": "fort",
+      "bounds": [
+        356,
+        620,
+        412,
+        676
+      ],
+      "base_target_y": 67,
+      "target_y": 67,
+      "water_samples_before": 5,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "fort-03",
+      "kind": "fort",
+      "bounds": [
+        568,
+        216,
+        624,
+        272
+      ],
+      "base_target_y": 67,
+      "target_y": 67,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "fort-04",
+      "kind": "fort",
+      "bounds": [
+        480,
+        196,
+        536,
+        252
+      ],
+      "base_target_y": 69,
+      "target_y": 69,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "landmark-01",
+      "kind": "landmark",
+      "bounds": [
+        727,
+        807,
+        762,
+        842
+      ],
+      "base_target_y": 69,
+      "target_y": 69,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "landmark-02",
+      "kind": "landmark",
+      "bounds": [
+        399,
+        807,
+        434,
+        842
+      ],
+      "base_target_y": 67,
+      "target_y": 67,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "landmark-03",
+      "kind": "landmark",
+      "bounds": [
+        512,
+        838,
+        529,
+        851
+      ],
+      "base_target_y": 74,
+      "target_y": 74,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "ruins-01",
+      "kind": "ruins",
+      "bounds": [
+        111,
+        819,
+        161,
+        869
+      ],
+      "base_target_y": 130,
+      "target_y": 130,
+      "water_samples_before": 5,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "ruins-02",
+      "kind": "ruins",
+      "bounds": [
+        135,
+        399,
+        185,
+        449
+      ],
+      "base_target_y": 116,
+      "target_y": 116,
+      "water_samples_before": 3,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "ruins-03",
+      "kind": "ruins",
+      "bounds": [
+        103,
+        303,
+        153,
+        353
+      ],
+      "base_target_y": 122,
+      "target_y": 122,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "ruins-04",
+      "kind": "ruins",
+      "bounds": [
+        79,
+        691,
+        129,
+        741
+      ],
+      "base_target_y": 135,
+      "target_y": 135,
+      "water_samples_before": 1,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "ruins-05",
+      "kind": "ruins",
+      "bounds": [
+        111,
+        891,
+        161,
+        941
+      ],
+      "base_target_y": 115,
+      "target_y": 115,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "small_town-01",
+      "kind": "small_town",
+      "bounds": [
+        712,
+        212,
+        816,
+        316
+      ],
+      "base_target_y": 65,
+      "target_y": 65,
+      "water_samples_before": 2339,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "small_town-02",
+      "kind": "small_town",
+      "bounds": [
+        712,
+        552,
+        816,
+        656
+      ],
+      "base_target_y": 66,
+      "target_y": 66,
+      "water_samples_before": 1364,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "village-01",
+      "kind": "village",
+      "bounds": [
+        681,
+        417,
+        784,
+        520
+      ],
+      "base_target_y": 68,
+      "target_y": 68,
+      "water_samples_before": 480,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "village-02",
+      "kind": "village",
+      "bounds": [
+        549,
+        557,
+        652,
+        660
+      ],
+      "base_target_y": 68,
+      "target_y": 68,
+      "water_samples_before": 294,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "village-03",
+      "kind": "village",
+      "bounds": [
+        165,
+        197,
+        268,
+        300
+      ],
+      "base_target_y": 63,
+      "target_y": 63,
+      "water_samples_before": 5641,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "village-04",
+      "kind": "village",
+      "bounds": [
+        717,
+        669,
+        820,
+        772
+      ],
+      "base_target_y": 65,
+      "target_y": 65,
+      "water_samples_before": 289,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "village-05",
+      "kind": "village",
+      "bounds": [
+        413,
+        453,
+        516,
+        556
+      ],
+      "base_target_y": 67,
+      "target_y": 67,
+      "water_samples_before": 987,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "village-06",
+      "kind": "village",
+      "bounds": [
+        285,
+        689,
+        388,
+        792
+      ],
+      "base_target_y": 68,
+      "target_y": 68,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "village-07",
+      "kind": "village",
+      "bounds": [
+        425,
+        685,
+        528,
+        788
+      ],
+      "base_target_y": 67,
+      "target_y": 67,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "village-08",
+      "kind": "village",
+      "bounds": [
+        565,
+        433,
+        668,
+        536
+      ],
+      "base_target_y": 69,
+      "target_y": 69,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "village-09",
+      "kind": "village",
+      "bounds": [
+        557,
+        725,
+        660,
+        828
+      ],
+      "base_target_y": 66,
+      "target_y": 66,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "village-10",
+      "kind": "village",
+      "bounds": [
+        797,
+        381,
+        900,
+        484
+      ],
+      "base_target_y": 67,
+      "target_y": 67,
+      "water_samples_before": 3390,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "watchtower-01",
+      "kind": "watchtower",
+      "bounds": [
+        205,
+        809,
+        220,
+        824
+      ],
+      "base_target_y": 108,
+      "target_y": 108,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "watchtower-02",
+      "kind": "watchtower",
+      "bounds": [
+        669,
+        549,
+        684,
+        564
+      ],
+      "base_target_y": 77,
+      "target_y": 77,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "watchtower-03",
+      "kind": "watchtower",
+      "bounds": [
+        249,
+        413,
+        264,
+        428
+      ],
+      "base_target_y": 72,
+      "target_y": 72,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "watchtower-04",
+      "kind": "watchtower",
+      "bounds": [
+        469,
+        301,
+        484,
+        316
+      ],
+      "base_target_y": 74,
+      "target_y": 74,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "watchtower-05",
+      "kind": "watchtower",
+      "bounds": [
+        417,
+        341,
+        432,
+        356
+      ],
+      "base_target_y": 79,
+      "target_y": 79,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "watchtower-06",
+      "kind": "watchtower",
+      "bounds": [
+        173,
+        741,
+        188,
+        756
+      ],
+      "base_target_y": 120,
+      "target_y": 120,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "watchtower-07",
+      "kind": "watchtower",
+      "bounds": [
+        757,
+        369,
+        772,
+        384
+      ],
+      "base_target_y": 75,
+      "target_y": 75,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "watchtower-08",
+      "kind": "watchtower",
+      "bounds": [
+        685,
+        609,
+        700,
+        624
+      ],
+      "base_target_y": 71,
+      "target_y": 71,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "watchtower-09",
+      "kind": "watchtower",
+      "bounds": [
+        637,
+        401,
+        652,
+        416
+      ],
+      "base_target_y": 73,
+      "target_y": 73,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "watchtower-10",
+      "kind": "watchtower",
+      "bounds": [
+        257,
+        689,
+        272,
+        704
+      ],
+      "base_target_y": 70,
+      "target_y": 70,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "watchtower-11",
+      "kind": "watchtower",
+      "bounds": [
+        253,
+        313,
+        268,
+        328
+      ],
+      "base_target_y": 75,
+      "target_y": 75,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "watchtower-12",
+      "kind": "watchtower",
+      "bounds": [
+        677,
+        729,
+        692,
+        744
+      ],
+      "base_target_y": 70,
+      "target_y": 70,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "watchtower-13",
+      "kind": "watchtower",
+      "bounds": [
+        245,
+        757,
+        260,
+        772
+      ],
+      "base_target_y": 78,
+      "target_y": 78,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "watchtower-14",
+      "kind": "watchtower",
+      "bounds": [
+        545,
+        325,
+        560,
+        340
+      ],
+      "base_target_y": 69,
+      "target_y": 69,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "windmill-01",
+      "kind": "windmill",
+      "bounds": [
+        691,
+        339,
+        726,
+        374
+      ],
+      "base_target_y": 70,
+      "target_y": 70,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "windmill-02",
+      "kind": "windmill",
+      "bounds": [
+        394,
+        234,
+        439,
+        279
+      ],
+      "base_target_y": 69,
+      "target_y": 69,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "windmill-03",
+      "kind": "windmill",
+      "bounds": [
+        403,
+        391,
+        438,
+        426
+      ],
+      "base_target_y": 75,
+      "target_y": 75,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "windmill-04",
+      "kind": "windmill",
+      "bounds": [
+        558,
+        362,
+        603,
+        407
+      ],
+      "base_target_y": 70,
+      "target_y": 70,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "windmill-05",
+      "kind": "windmill",
+      "bounds": [
+        651,
+        279,
+        686,
+        314
+      ],
+      "base_target_y": 70,
+      "target_y": 70,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    },
+    {
+      "id": "windmill-06",
+      "kind": "windmill",
+      "bounds": [
+        474,
+        366,
+        519,
+        411
+      ],
+      "base_target_y": 71,
+      "target_y": 71,
+      "water_samples_before": 0,
+      "water_samples_after": 0,
+      "fully_adapted_offline": true
+    }
+  ],
+  "unresolved_sites": [],
+  "paste_allowed": false,
+  "verification_complete": false,
+  "pending": [
+    "offline grid adaptation only; no Minecraft world was modified",
+    "apply and verify the plan on a working world copy",
+    "foundation, floating-block, vanilla-structure, border, and in-game verification remain pending"
+  ],
+  "source": {
+    "sites": "output/verification/candidate-991827/sites.json",
+    "sites_sha256": "ccfa235b422dda3e87d16721716ea6ab86e0ff4afc011e11dd36c9a6cc5db66c",
+    "terrain": "output/verification/candidate-991827/terrain-fullres.npz",
+    "terrain_sha256": "b88bd3e816baabe010ca9669a7033a9c76f20aa1a2bff6c82932201d9e7a6509",
+    "world_modified": false,
+    "adapted_terrain_sha256": "f4e3bde98c3d654117fab190ec39c5a6bbc8bb07a69ace2049dff9fa27b9f7fc"
+  }
+}
